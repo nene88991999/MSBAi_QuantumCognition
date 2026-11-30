@@ -10,7 +10,7 @@ Replace this section in your private copy with the team name, member names, agre
 - shared/: proposal, frozen plan, analysis, report, deck, and revision record.
 - docs/: AI attribution, contribution/review records, and instructions for reproducing the analysis.
 
-Keep the public course code as the documented starting version. Record its commit identifier and changes. Use a local data directory for raw outputs and preserve them in the approved private evidence store; supply the location and access instructions to the instructor. The ignore file is a starting precaution, and never removes files already tracked by Git.
+Keep the public course code as the documented starting version. Record its commit identifier and changes. Use a local data directory for raw outputs and preserve them in the approved private evidence store; supply the location and access instructions to the instructor. Rename gitignore.template to .gitignore in the assigned private repository. It is a starting precaution and never removes files already tracked by Git.
 
 ## Milestones
 
