@@ -2,9 +2,9 @@ BADM 590  ·  Quantum Approaches for Decision Making
 
 Quantum Cognition, Agency, and Human-AI Decision Making
 
-Spring 2027  ·  2 credit hours  ·  8 weeks  ·  MSBAi, Gies College of Business, University of Illinois Urbana-Champaign
+Spring 2027  ·  4 credit hours  ·  8 weeks  ·  MSBAi, Gies College of Business, University of Illinois Urbana-Champaign
 
-Instructor: Nathan Yang  ·  Sixteen 90-minute sessions, two per week  ·  Roughly 10 to 11 hours of student effort per week
+Instructor: Nathan Yang  ·  Sixteen 90-minute sessions, two per week  ·  Plan for about 24 hours of total academic work per week, including live meetings, recorded and guided learning, readings, practice, and project work.
 
 Course Description
 
@@ -31,11 +31,11 @@ Schedule
 | 1 | Why Classical Models Break Down | Discussion 1; select and document a company decision. |
 | 2 | Contextuality and Order Effects | Discussion 2; develop the proposal and question battery. |
 | 3 | Human-AI Decision Teaming | Discussion 3; individual practice; team proposal due at the end of Week 3. |
-| 4 | Audit Verdicts and Managerial Action | Pilot, repair, and freeze the collection plan before the main run. |
-| 5 | Free Will and Axiomatic Agency | Collection opens under the frozen plan; develop an ungraded definition-and-evidence paragraph. |
-| 6 | Agency over Time and Procedural Control | Collection closes; complete supplied agency practice and refine the recommendation. |
-| 7 | Analysis and Peer Critique | Analysis, report and deck drafts, peer critique, and recorded revisions. |
-| 8 | Presentations and Individual Defense | Team presentations and individual defenses; report, deck, and individual reflection due. |
+| 4 | Audit Verdicts and Managerial Action | Pilot, repair, and freeze the collection plan; peer check-in 1. |
+| 5 | Free Will and Axiomatic Agency | Collection opens under the frozen plan; definition-and-evidence practice; peer check-in 2. |
+| 6 | Agency over Time and Procedural Control | Collection closes; agency practice and recommendation; peer check-in 3. |
+| 7 | Analysis and Peer Critique | Analysis, draft report and deck, peer critique and revisions; peer check-in 4 uses this critique. |
+| 8 | Presentations and Individual Defense | Team presentations and individual defenses; report, deck, reflection, and confidential teammate evaluation due. |
 
 Team Project: A Synthetic Panel, Audited
 
@@ -52,10 +52,12 @@ Assessment
 | Discussion 1 | Individual | 10 | 10% |
 | Discussion 2 | Individual | 10 | 10% |
 | Discussion 3 | Individual | 10 | 10% |
-| Project Part 1: research proposal | Team | 25 | 25% |
-| Project Part 2: audit report and deck | Team | 30 | 30% |
-| Project Part 2: oral defense | Individual | 5 | 5% |
+| Project Part 1: research proposal | Team | 10 | 10% |
+| Project Part 2: audit report and deck | Team | 20 | 20% |
+| Project Part 2: oral defense | Individual | 20 | 20% |
 | Reflection memo | Individual | 10 | 10% |
+| Peer check-ins (four × 1.5) | Individual | 6 | 6% |
+| Confidential teammate evaluation | Individual | 4 | 4% |
 | Audit practice notebook | Individual | Ungraded | Ungraded |
 | Total |  | 100 | 100% |
 
@@ -69,6 +71,10 @@ Materials, Tools, and Course Policies
 
 No textbook purchase is required. The repository provides module notes adapted from Quantum Cognition for Management (Yang, manuscript), a philosophy primer, lecture transcripts, and a reading guide with links to articles and author manuscripts. Modules 7–8 revisit these resources while students analyze and explain their evidence. Begin with the suggested introductory readings. Technical and extension readings are optional unless Canvas assigns them.
 
-Use the supplied Lumen collection notebook in VS Code with the instructor-confirmed model and settings. The offline examples and practice audit make no model calls; the collector makes calls only when explicitly enabled. Follow the collection handout for access, logs, costs, and the Week 4 freeze. Use the approved private team repository for project work and submit through Canvas with the repository link and commit identifier. The public course repository supplies readings, templates, and code. Keep credentials and raw interviews in approved private locations. Canvas supplies exact dates and submission links.
+Use the supplied Lumen collection notebook in VS Code with the instructor-confirmed model and settings. Complete the access and offline setup check before Week 1; the teaching team will publish the approved model ID, settings, and budget in Canvas. The Week 4 pilot freezes the research protocol, and collection runs in Weeks 5–6. Keep credentials and raw interviews in approved private locations. Use the approved private team repository and submit through Canvas with its link and commit identifier. Canvas supplies exact dates and submission links. The public repository mirrors the current Box student package.
 
-Regular live-session and studio attendance is recommended and is not graded separately. The scheduled oral defense is assessed individually. Discussions, Module 3 practice, the oral defense, and the reflection are individual; the proposal, report, deck, and project records are team submissions. The table applies to the entire eight-module course: team work contributes 55% and individual work 45%. Modules 5–8 extend the same project and add no separately graded assignment. Assessment IDs and established filenames are retained for continuity; their numbers do not override the due weeks stated here.
+Regular live-session and studio attendance is recommended and is not graded separately. Discussions contribute 30%; the team project 30% (proposal 10%, report and deck 20%); the individual project 30% (oral defense 20%, reflection 10%); and peer engagement 10% (four check-ins totaling 6%, confidential teammate evaluation 4%). The total is 100%. Practice is ungraded. Peer engagement is assessed individually through brief check-ins in Weeks 4–7 and an instructor-only teammate evaluation in Week 8. See M1_8_Peer_Engagement. Team work contributes 30% and individually assessed work 70%. Established assessment IDs and filenames retain their links; use the due weeks stated here.
+
+## Workload Planning
+
+The estimate follows the university’s eight-week, four-credit workload framework. Weekly effort varies with prior preparation and project stage. Live meetings contribute three clock hours per week; recorded explanations, guided exercises, instructor-supported discussion, reading, and independent or team work make up the remainder. The teaching team will confirm the detailed activity-time map before Week 1. Source: https://provost.illinois.edu/policies/policies/courses/credit-hour-definition/assigning-credit-hours/

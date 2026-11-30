@@ -76,3 +76,7 @@ Keep new agency examples separate from the frozen study.
 
 Week 5 opens the collection window. Week 6 closes it. Week 7 supports analysis and peer critique; Week 8 holds presentations and individual defenses. The new philosophy material can improve interpretation without adding unplanned experimental arms.
 
+
+## Assessment Reminder
+
+Use the existing workshop output for this week’s brief peer check-in. After the first meeting, post the reflection; before the second, respond constructively to a classmate; then record a short follow-through note. The check-in is worth 1.5%, with full instructions in [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).

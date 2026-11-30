@@ -1,10 +1,10 @@
 # Project Part 2 Audit Report and Client Presentation
 
-M4A1 team report 30 points  |  M4A3 individual defense 5 points  |  Week 8
+M4A1 team report 20 points  |  M4A3 individual defense 20 points  |  Week 8
 
 Run the design you proposed, report what the model produced, and recommend the next action the evidence supports. Explain how your judgment changed from Part 1. A carefully documented small, contradictory, or inconclusive result can earn full credit.
 
-The shared team report and deck count for 30% of the full eight-module course. Each student’s oral defense counts separately for 5%. The research proposal is due in Week 3, the collection plan freezes in Week 4, collection runs in Weeks 5–6, and analysis and peer critique take place in Week 7.
+The shared team report and deck count for 20% of the full course. Each student’s oral defense counts separately for 20% and, with the 10% reflection, forms the 30% individual project. The proposal is due in Week 3, the collection plan freezes in Week 4, collection runs in Weeks 5–6, and analysis and peer critique take place in Week 7.
 
 ## Required Deliverables
 
@@ -44,35 +44,39 @@ If a conditional group is empty or the sample is too small for a stable interval
 
 | Criterion | Points | Evidence for Full Credit |
 | --- | --- | --- |
-| Execution and Records | 6 | Follows the frozen design, documents departures, preserves the two panel procedures and extra conditions, and supplies reproducible records. |
-| Calculations and Uncertainty | 10 | Uses correct counts and denominators, computes all three statistics and the bracket contrasts, and uses a defensible bootstrap with transparent missing-data treatment. |
-| Interpretation and Rival | 7 | Reads the results jointly, applies precommitted thresholds, tests the rival, and keeps model evidence separate from claims about people. |
-| Recommendation and Deck | 4 | Connects the evidence to an action, owner, review condition, and next human validation step; presents a clear 6–10 slide deck within ten minutes. |
-| Revision and Attribution | 3 | Documents changes from Part 1 and their evidence, with complete AI Attribution and member contribution records. |
+| Execution and Records | 4 | Follows the frozen design, documents departures, preserves the two panel procedures and extra conditions, and supplies reproducible records. |
+| Calculations and Uncertainty | 6 | Uses correct counts and denominators, computes all three statistics and the bracket contrasts, and uses a defensible bootstrap with transparent missing-data treatment. |
+| Interpretation and Rival | 5 | Reads the results jointly, applies precommitted thresholds, tests the rival, and keeps model evidence separate from claims about people. |
+| Recommendation and Deck | 3 | Connects the evidence to an action, owner, review condition, and next human validation step; presents a clear 6–10 slide deck within ten minutes. |
+| Revision and Attribution | 2 | Documents changes from Part 1 and their evidence, with complete AI Attribution and member contribution records. |
 
-Total: 30 points. Score each criterion using the anchors below; half points may be used. The direction of your finding does not affect the score.
+Total: 20 points. Score each criterion using the anchors below; half points may be used. The direction of your finding does not affect the score.
 
 Full credit: accurate, complete, and supported. About three quarters: sound reasoning with a minor omission. About half: a substantial omission or error weakens the argument. About one quarter: a relevant attempt with little support. Zero: absent or unrelated. Apply these anchors within each criterion, rather than counting words mechanically.
 
-This 30-point rubric determines the shared team score, worth 30% of the full course. Agency and welfare reasoning is assessed within the existing interpretation and recommendation criteria; the rubric adds no points and favors no philosophical position.
+This 20-point rubric determines the shared team score, worth 20% of the full course. Agency and welfare reasoning is assessed within the interpretation and recommendation criteria; no philosophical position is favored.
+
+## Peer Engagement and Confidential Feedback
+
+Use the existing Week 7 critique for the peer check-in. In Week 8, submit the separate confidential teammate evaluation through the instructor-only Canvas assignment in M1_8_Peer_Engagement. It is scored for evidence and constructive feedback. Ratings do not automatically adjust project scores. Keep named evaluations out of repositories and shared files.
 
 ## Individual Oral Defense Rubric
 
-Each member answers questions about the entire audit, including the design, calculations, uncertainty, and recommendation. Prepare beyond your assigned task. Respond without live AI assistance or answers supplied by teammates. The instructor directs comparable core questions to each student and may follow up on the team’s actual evidence. The team submission score and each student’s defense score are recorded separately.
+Each member answers questions about the entire audit. Prepare one explanation of the design and records, one calculation with its denominator and uncertainty, and one interpretation connecting evidence to action. The five-minute defense samples all three areas. The instructor uses comparable core prompts and may ask a brief follow-up about the team’s evidence. Prepare beyond your assigned task. Answer without live AI assistance or teammate prompting. Clear reasoning earns credit regardless of speaking style or agreement with the instructor’s preferred conclusion.
 
 Allow ten minutes per team plus five minutes per student. Presentations and individual defenses take place across the two Week 8 meetings and any posted overflow block. Follow the individual slots in Canvas and prepare to explain the entire audit.
 
 | Criterion | Points | Evidence for Full Credit |
 | --- | --- | --- |
-| Design and Records | 2 | Explains the team’s questions, six conditions, controls, and response records accurately. |
-| Calculations and Uncertainty | 2 | Reconstructs a calculation and explains its denominator, resampling unit, and uncertainty. |
-| Interpretation and Action | 1 | Defends the recommendation with the evidence, identifies a credible rival, and states the scope of the claim. |
+| Design and Records | 8 | Explains the team’s questions, six conditions, controls, and response records accurately. |
+| Calculations and Uncertainty | 8 | Reconstructs a calculation and explains its denominator, resampling unit, and uncertainty. |
+| Interpretation and Action | 4 | Defends the recommendation with the evidence, identifies a credible rival, and states the scope of the claim. |
 
-Total: 5 points. Score each criterion using the anchors below; half points may be used. The direction of your finding does not affect the score.
+Total: 20 points. Score each criterion using the anchors below; half points may be used. The direction of your finding does not affect the score.
 
 Full credit: accurate, complete, and supported. About three quarters: sound reasoning with a minor omission. About half: a substantial omission or error weakens the argument. About one quarter: a relevant attempt with little support. Zero: absent or unrelated. Apply these anchors within each criterion, rather than counting words mechanically.
 
-Score each student’s own answers separately under M4A3. This five-point rubric is worth 5% of the full course, in addition to the shared 30-point M4A1 team score. Both sets of instructions are kept in this Project Part 2 brief.
+Score each student’s own answers separately under M4A3, worth 20 points and 20% of the course. The shared team report and deck receive their own 20-point M4A1 score. The reflection is scored separately under M4A2. Use the common core questions and criterion weights for every student.
 
 ## Use of AI
 

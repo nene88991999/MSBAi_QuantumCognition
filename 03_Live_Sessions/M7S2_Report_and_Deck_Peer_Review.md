@@ -76,3 +76,7 @@ Use Canvas for exact dates and confirmed assessment rules.
 
 No new grade percentages are introduced by this deck. Check file accessibility and that links work without private credentials. The reflection follows the existing brief, including its stated length, unless the instructor posts a revision.
 
+
+## Assessment Reminder
+
+The existing report/deck critique and revision log supply the Week 7 peer check-in (1.5%). Summarize the critique, your constructive response, and the revision or reason for retaining the original analysis. A second review is not required. See [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).

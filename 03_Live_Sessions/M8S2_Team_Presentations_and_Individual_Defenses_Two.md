@@ -49,3 +49,7 @@ Submit your own reflection using the posted deadline.
 
 The two regular meetings provide 160 minutes of presentation and defense time, after opening and closing activities. For 22 students, defenses take 110 minutes. Seven team talks add 70 minutes; eight add 80. Reserve a 30-minute overflow block and post each student’s slot. With seven teams, 20 minutes of overflow is required; with eight, all 30 minutes is required. This reserve must be scheduled; the deck does not claim it has been booked. Exact due dates and slot assignments are in Canvas.
 
+
+## Assessment Reminder
+
+The team report/deck and individual oral defense each contribute 20%; the individual reflection contributes 10%. Submit the separate confidential teammate evaluation (4%) through the instructor-only Canvas assignment. See [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).

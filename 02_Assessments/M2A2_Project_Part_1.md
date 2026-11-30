@@ -1,6 +1,6 @@
 # Project Part 1 Research Proposal and Audit Design
 
-M2A2  |  Team  |  25 points  |  25% of course  |  Week 3
+M2A2  |  Team  |  10 points  |  10% of course  |  Week 3
 
 Choose a real company decision and design an audit of AI-generated respondents before collecting results. Your proposal should explain why the questions could affect answers, what the competing explanations predict, and how the result would inform the company’s next step.
 
@@ -46,13 +46,13 @@ The Collection Guide supplies a six-condition design and a matching notebook. Yo
 
 | Criterion | Points | Evidence for Full Credit |
 | --- | --- | --- |
-| Decision and Public Evidence | 4 | States a concrete decision and outcome, uses credible public evidence, and explains the role and limits of a synthetic panel. |
-| Frames and Battery | 6 | Grounds competing frames in the setting and provides clear, balanced A, B, and F questions with coding and a directional hypothesis. |
-| Comparison and Records | 6 | Includes the two panels, counterbalanced orders, direct and assessed conditions, comparable personas, and a feasible generation and recording plan. |
-| Rival and Decision Rules | 6 | Names the strongest rival and its test; precommits thresholds and actions for meaningful, small, contradictory, and uncertain findings. |
-| Attribution and Reproducibility | 3 | Provides a dated proposal, usable attachments, sources, and an AI log and contribution record showing the team’s initial framing, member responsibilities, and verification. |
+| Decision and Public Evidence | 2 | States a concrete decision and outcome, uses credible public evidence, and explains the role and limits of a synthetic panel. |
+| Frames and Battery | 2 | Grounds competing frames in the setting and provides clear, balanced A, B, and F questions with coding and a directional hypothesis. |
+| Comparison and Records | 2 | Includes the two panels, counterbalanced orders, direct and assessed conditions, comparable personas, and a feasible generation and recording plan. |
+| Rival and Decision Rules | 3 | Names the strongest rival and its test; precommits thresholds and actions for meaningful, small, contradictory, and uncertain findings. |
+| Attribution and Reproducibility | 1 | Provides a dated proposal, usable attachments, sources, and an AI log and contribution record showing the team’s initial framing, member responsibilities, and verification. |
 
-Total: 25 points. Score each criterion using the anchors below; half points may be used. The direction of your finding does not affect the score.
+Total: 10 points. Score each criterion using the anchors below; half points may be used. The direction of your finding does not affect the score.
 
 Full credit: accurate, complete, and supported. About three quarters: sound reasoning with a minor omission. About half: a substantial omission or error weakens the argument. About one quarter: a relevant attempt with little support. Zero: absent or unrelated. Apply these anchors within each criterion, rather than counting words mechanically.
 

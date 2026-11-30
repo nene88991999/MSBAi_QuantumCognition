@@ -76,3 +76,7 @@ Keep the final conclusions open until collection.
 
 The next live session freezes the collection plan. No team presentation or individual oral defense is due in Week 4 under the eight-week schedule.
 
+
+## Assessment Reminder
+
+Use the existing workshop output for this week’s brief peer check-in. After the first meeting, post the reflection; before the second, respond constructively to a classmate; then record a short follow-through note. The check-in is worth 1.5%, with full instructions in [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).

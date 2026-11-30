@@ -1,6 +1,6 @@
 # Eight-Week Teaching Schedule
 
-This schedule and the [syllabus](Part1_Quantum_Cognition_Syllabus.md) govern the full eight-module course. The course retains 2 credits and sixteen 90-minute live meetings. Canvas supplies exact dates and submission links.
+This schedule and the [syllabus](Part1_Quantum_Cognition_Syllabus.md) govern the full eight-module course. The course carries 4 credits and sixteen 90-minute live meetings. Canvas supplies exact dates and submission links.
 
 | Week | Module | Assessment Progress |
 | --- | --- | --- |
@@ -16,3 +16,7 @@ This schedule and the [syllabus](Part1_Quantum_Cognition_Syllabus.md) govern the
 The proposal and report/deck are team submissions. Discussions, practice, oral defenses, and reflections are individual. The agency exercises prepare existing assessments and add no graded deliverable. All full-course weights are in the [assessment table](../02_Assessments/README.md).
 
 Both Week 8 sessions include presentations and defenses. The instructor posts individual slots and an overflow block when required by enrollment and team count. The regular decks allow 160 assessment minutes; 22 students and seven or eight teams require 180 or 190 minutes.
+
+## Peer Engagement and Preparation
+
+Four brief, individually graded check-ins accompany the existing work in Weeks 4–7 (1.5% each). The Week 7 check-in uses the existing peer critique. Submit the confidential teammate evaluation in Week 8 (4%) through the instructor-only Canvas assignment. Complete the Lumen access and offline setup check before Week 1; the teaching team posts the verified model, settings, and budget before launch.

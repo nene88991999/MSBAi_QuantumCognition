@@ -36,3 +36,7 @@ Full credit: accurate, complete, and supported. About three quarters: sound reas
 AI Assessment Scale level 1. AI may help brainstorm possible topics before you write. Write and revise the submitted prose yourself. Briefly identify any brainstorming tool and how you used it, or state that you did not use AI.
 
 Learning objectives: M4LO3, M4LO5, M7LO5, and M8LO5. There is no required direction of change and no requirement to claim that the original prediction was wrong.
+
+## Assessment Allocation
+
+This 10% reflection and the separate 20% oral defense form the 30% individual project. The confidential teammate evaluation is a different 4% peer-engagement task. Use this reflection to explain your own reasoning and revision; submit feedback about named teammates only through the instructor-only evaluation.

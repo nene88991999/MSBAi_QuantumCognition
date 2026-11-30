@@ -77,3 +77,7 @@ Bring unresolved questions to the next session.
 
 Week 7 Session 2 uses peer critique of the report and deck. The team should bring a coherent draft, even when its conclusion is inconclusive. Assessment rewards reasoning and evidence, not support for a favored model.
 
+
+## Assessment Reminder
+
+The existing report/deck critique and revision log supply the Week 7 peer check-in (1.5%). Summarize the critique, your constructive response, and the revision or reason for retaining the original analysis. A second review is not required. See [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).

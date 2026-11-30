@@ -96,3 +96,7 @@ Nathan Yang, Agency Erosion, October 2026 draft. Sequencing rights, the projecti
 Christian List, [Decision Theory Presupposes Free Will](https://philpapers.org/archive/LISDTP.pdf), 2024. Herman Cappelen, [Introduction to Conceptual Engineering](https://academic.oup.com/book/25598/chapter-abstract/192942115), 2018. Philosophical positions and proposed axioms are attributed views, rather than a consensus definition.
 
 [Philosophy primer](../04_Module_Notes/M1M5_Philosophy_Primer.docx) · [Agency practice](../06_Python/M5_6_Agency_Practice.md). The datasets are constructed teaching examples.
+
+## Assessment Reminder
+
+Use the existing workshop output for this week’s brief peer check-in. After the first meeting, post the reflection; before the second, respond constructively to a classmate; then record a short follow-through note. The check-in is worth 1.5%, with full instructions in [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).

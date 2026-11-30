@@ -54,3 +54,9 @@ Keep API keys out of every repository, including private ones. Inspect the actua
 Apply each assignment's AI policy. Where independent initial work is required, preserve it before using assistance. Record substantive AI contributions, what you changed, and how you checked the result in the existing AI Attribution Log. An assistant can explain GitHub steps; you remain responsible for understanding the work you submit. Obtain permission before including team work in a public portfolio.
 
 Use the [Project Templates and Collection Guide](M1_4_Project_Templates_and_Collection_Guide.md) for the existing attribution, contribution, and revision records. The [program guide](https://github.com/Business-Analytics-at-Gies/msbai-github-for-students) provides account setup and further help.
+
+## Team Starting Files and Confidential Feedback
+
+The [team repository starting files](../08_Team_Repository_Template/README.md) provide folders for individual reasoning, shared work, and review records. Wait for your assigned private repository; the course package does not create one. Follow the program’s student guide for access and VS Code setup. Keep raw model records in the approved private evidence location and identify that location in the repository README.
+
+Use issues, reviews, and contribution records to explain substantive work, including paired work and discussions. The peer-engagement grade rewards specific reflection and constructive feedback. Commit totals do not determine grades. Submit named teammate evaluations only through the instructor-only Canvas assignment, never through a repository, issue, or pull request.

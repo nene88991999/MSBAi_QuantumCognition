@@ -18,7 +18,7 @@ When a question reveals a weakness, identify its consequence and revise the clai
 
 The team uses 6–10 slides for a ten-minute presentation. Every student then has a separate five-minute oral defense, with no live AI assistance or teammate prompting. Both Week 8 sessions contain scheduled slots. Follow the individual timetable in Canvas, including any overflow block.
 
-One member submits the shared report, deck, executed notebook, data location, and attribution, contribution, and revision records by the end of Week 8. Identify all team members and provide the private repository link and submitted commit identifier. Use the [M4A1 brief](../02_Assessments/M4A1_Project_Part_2.md) for the full instructions and separate rubrics. The team report/deck contributes 30% of the course and the individual defense 5%.
+One member submits the shared report, deck, executed notebook, data location, and attribution, contribution, and revision records by the end of Week 8. Identify all team members and provide the private repository link and submitted commit identifier. Use the [M4A1 brief](../02_Assessments/M4A1_Project_Part_2.md) for the full instructions and separate rubrics. The team report/deck contributes 20% of the course and the individual defense 20%. Submit the separate 4% confidential teammate evaluation through the instructor-only Canvas assignment.
 
 ## Reflect on the Reasoning
 

@@ -26,4 +26,4 @@ Record the original statement, the feedback, the revision, and its reason. Prese
 
 ## Work to Take Away
 
-The two [Week 7 sessions](../03_Live_Sessions/README.md) produce reproducible results, readable figures, a revised report and deck, and a revision log. These prepare the existing 30% team report/deck and 5% individual defense; peer critique adds no separate grade. Use the [M4A1 brief](../02_Assessments/M4A1_Project_Part_2.md) for the complete requirements. Read the short Module 7 conclusion after the studio work.
+The two [Week 7 sessions](../03_Live_Sessions/README.md) produce reproducible results, readable figures, a revised report and deck, and a revision log. These prepare the 20% team report/deck and 20% individual defense. The Week 7 check-in is worth 1.5% and uses this existing critique and follow-through; see the [peer-engagement brief](../02_Assessments/M1_8_Peer_Engagement.md). Use the [M4A1 brief](../02_Assessments/M4A1_Project_Part_2.md) for the complete requirements. Read the short Module 7 conclusion after the studio work.

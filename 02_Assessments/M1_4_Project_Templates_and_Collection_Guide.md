@@ -123,7 +123,7 @@ Work produced and file or commit: [response]
 Member who checked the work and result of the check: [response]
 Decisions agreed by the team: [response]
 
-Record substantive contributions as the work proceeds. All members review the final submission and prepare to explain the full audit. The contribution record supports transparency; it does not introduce a separate graded activity or an automatic peer-score adjustment.
+Record substantive contributions as the work proceeds. All members review the final submission and prepare to explain the full audit. The contribution record supplies evidence for reflection, peer engagement, and instructor review. It is not a separate graded item. The confidential teammate evaluation is worth 4%; submit it only through the instructor-only Canvas assignment. Ratings do not automatically adjust team scores, and commit counts do not determine grades.
 
 ### GitHub Reviews
 

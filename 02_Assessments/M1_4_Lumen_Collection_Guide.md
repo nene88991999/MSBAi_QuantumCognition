@@ -1,6 +1,6 @@
 # Collecting a Synthetic Panel with Lumen
 
-BADM 590 | Team Project Collection | November 21 2026
+BADM 590 | Team Project Collection | November 29 2026
 
 Your team will examine whether the order of questions changes an AI model's answers. Use the Lumen collection notebook to send the questions, preserve the responses, and prepare the input for the Project Audit Starter. Lumen is the campus model gateway; an API is the interface through which your Python code sends a request and receives a response.
 
@@ -18,7 +18,7 @@ Keep the key out of code, notebook cells, screenshots, logs, and GitHub. Use fic
 
 ## Follow the Course Schedule
 
-Prepare the proposal in Week 3. Check the collection workflow and freeze the plan in Week 4. Collect in Weeks 5 and 6, then analyze and review the evidence in Week 7. Use Canvas for exact dates. The collection exercise supports the existing team project.
+Before Week 1, complete the offline setup check, confirm that you can sign in, and report any access problem to the teaching team. The team will post the approved model ID, settings, and coin allowance in Canvas after checking student access and a technical pilot. Do not treat the candidate configuration or example cost as an approved entitlement. Prepare the proposal in Week 3, pilot and freeze the research plan in Week 4, collect in Weeks 5–6, and analyze in Week 7.
 
 <!-- pagebreak -->
 
