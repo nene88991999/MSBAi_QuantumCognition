@@ -1,4 +1,4 @@
-# Conclusion to Agency over Time
+# Conclusion to Agency Over Time
 
 This module followed a decision through time. Asking the same question twice showed us immediate repetition. Returning to it after another question showed us revision. We also saw why an unchanged group percentage can conceal many people changing their answers. A useful record preserves the individual history and the conditions under which it occurred.
 
