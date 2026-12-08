@@ -80,3 +80,9 @@ No new grade percentages are introduced by this deck. Check file accessibility a
 ## Assessment Reminder
 
 The existing report/deck critique and revision log supply the Week 7 peer check-in (1.5%). Summarize the critique, your constructive response, and the revision or reason for retaining the original analysis. A second review is not required. See [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).
+
+## Assessment Workshop Guidance
+
+Use the M4A1 sample defense questions in the existing individual preparation activity. Students may consult their submitted report, deck, notebook, saved results, frozen plan, and brief notes, while answering independently without live AI or teammate prompting. Rehearse locating evidence in all three rubric areas. Upload the team package at least 24 hours before the assigned presentation.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

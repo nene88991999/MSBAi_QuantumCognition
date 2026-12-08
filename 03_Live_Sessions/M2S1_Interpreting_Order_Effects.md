@@ -144,3 +144,9 @@ Use that reasoning in Discussion 2.
 ### Discussion and Work
 
 Write your own M2A1 discussion outline. Then identify one proposal weakness to discuss with your team. Discussion 2 is individual; the proposal is a shared team submission.
+
+## Assessment Workshop Guidance
+
+During the existing M2A1 writing activity, compare the two routes in the revised brief. Slate-only designs keep the alternatives and final outcome fixed while reversing position. Frame-order designs keep paired binary A and B answers for q. A slate ranking or final choice alone does not supply those pairs. Give students two minutes to verify that their records support their proposed statistic.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

@@ -135,8 +135,8 @@ def validate_config(config):
         raise ValueError("Supply the exact approved Lumen model ID.")
     if any(not isinstance(c[k], str) or not c[k].strip() for k in ("system_instruction", "background")):
         raise ValueError("Supply the instruction and common background.")
-    if not isinstance(c["personas"], list) or len(c["personas"]) < 2:
-        raise ValueError("Use at least two persona blocks, including for a pilot.")
+    if not isinstance(c["personas"], list) or len(c["personas"]) < 1:
+        raise ValueError("Use at least one persona block for a dry run.")
     ids = []
     for persona in c["personas"]:
         pid = persona.get("persona_id", "")
@@ -251,6 +251,8 @@ def collect(config, output_dir, *, mode="dry_run", transport=None,
     if mode not in ("dry_run", "pilot", "main"):
         raise ValueError("Use dry_run, pilot, or main.")
     live = mode != "dry_run"
+    if live and len(c["personas"]) < 2:
+        raise ValueError("Use at least two persona blocks for a live pilot or main run.")
     if live and (transport is None or not model_and_settings_approved):
         raise CollectionStopped("Confirm the instructor's model and settings before live collection.")
     if mode == "main" and c["example_only"]:
@@ -429,7 +431,8 @@ def check_export(output_dir):
         blocks[row["persona_id"]].add(row["condition"])
         if not (out / row["raw_file"]).is_file():
             raise ValueError("Missing raw record.")
-    if len(blocks) < 2 or any(conditions != set(DESIGN) for conditions in blocks.values()):
+    minimum = 1 if summary.get("mode") == "dry_run" and all(row.get("data_origin") == "dry_run" for row in records) else 2
+    if len(blocks) < minimum or any(conditions != set(DESIGN) for conditions in blocks.values()):
         raise ValueError("Incomplete persona blocks.")
     return {"mode": summary["mode"], "personas": len(blocks), "interviews": len(records),
             "records_file": str(out / summary["records_file"])}

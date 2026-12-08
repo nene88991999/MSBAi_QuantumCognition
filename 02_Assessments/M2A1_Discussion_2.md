@@ -10,15 +10,23 @@ Slate order concerns the sequence of alternatives or items under consideration. 
 
 1. Identify a company decision and link a public source for the setting. State whether your proposed comparison concerns slate order, frame order, or both. Explain the classification using the actual items.
 
-2. Write two brief framing questions, A and B, and one final yes-or-no decision question, F. Show the two sequences: A then B then F, and B then A then F. Explain why the two frames could compete.
+2. For slate order, reverse a fixed set of alternatives and keep the final outcome question F identical, such as whether the user chooses a named option. For frame order, write yes-or-no questions A, B, and F and show A–B–F versus B–A–F. If you study both, identify what changes in each comparison. One route is sufficient.
 
-3. Explain how you would make the groups comparable and keep the wording and background information the same. State the order effect you would calculate from F and the paired A and B answers you would retain for the QQ calculation.
+3. Keep groups comparable, with identical wording and facts. State the F difference you would calculate. Frame-order designs retain each respondent’s paired binary A and B answers for q. Slate-only designs retain the presented order and final choice. Rankings or final choices alone cannot supply q.
 
-4. Name the strongest rival and one additional observation it predicts. State why an interval for q that contains zero can still leave the QQ check unresolved. Describe a result that would change your initial interpretation.
+4. Name the strongest rival and an additional observation it predicts. Explain why a q interval containing zero can remain too wide to establish practical agreement with the QQ restriction. If your slate design lacks binary answer pairs, explain why q is unavailable and use the lecture’s frame example for this uncertainty point. State what would change your interpretation; no data collection or interval calculation is required.
+
+## Two Short Design Examples
+
+Slate order: an invented retailer shows the same two service plans, basic then premium or premium then basic, with identical descriptions. F asks, “Would you choose the premium plan?” This tests presentation position; it supplies no A–B answer pairs for q. A useful rival check is whether recall of the plans changes with position.
+
+Frame order: the retailer asks “Would the service save you time?” (A) and “Are you comfortable with its data use?” (B), in either order, before “Would you enable it?” (F). Save the A and B answers from each interview. If an illustrative q interval spans −12 to +12 percentage points, containing zero leaves substantial departures possible; it does not establish agreement within a ±5-point tolerance.
+
+In the M2S1 workshop, check that only the chosen order changes and that your records support your proposed statistic. This ungraded check uses the examples above; your post should use a public source.
 
 ## Submission
 
-Post 300–400 words in the Canvas discussion and write one substantive peer response of about 100–150 words. Sources and a brief AI disclosure may sit outside the word count. Use the exact dates shown in Canvas; allow time to respond to a classmate.
+Post 300–400 words and one substantive 100–150-word peer response in Canvas. Sources and a brief AI disclosure may sit outside the word count. Use the two Canvas deadlines; post your initial contribution at least 24 hours before the reply deadline.
 
 ## Peer Response and Assessment
 
@@ -33,7 +41,7 @@ AI Assessment Scale level 2. AI may help draft the post, but you must check the 
 | Criterion | Points | Evidence for Full Credit |
 | --- | --- | --- |
 | Setting and Order | 2 | Grounds the decision in a public source and correctly explains slate order, frame order, or their combination. |
-| Comparison Design | 3 | Provides A, B, and F; reverses A and B while retaining F; controls relevant differences and preserves complete answer pairs. |
+| Comparison Design | 3 | Specifies the chosen route: fixed alternatives and a common outcome for slate order, or A, B, F and paired answers for frame order; controls other differences and explains QQ applicability. |
 | Rival and Interpretation | 3 | Names a credible rival, a discriminating observation, and an accurate interpretation of uncertainty and QQ tolerance. |
 | Peer Response and Clarity | 2 | Gives a specific design improvement to a peer with a clear reason. |
 

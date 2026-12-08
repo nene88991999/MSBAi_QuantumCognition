@@ -1,0 +1,55 @@
+{
+  "attempt_id": 13,
+  "interview_id": "example_01_constructed_AB",
+  "persona_id": "example_01",
+  "condition": "constructed_AB",
+  "question": "A",
+  "question_attempt": 1,
+  "timestamp": "2026-12-08T04:41:30.433712+00:00",
+  "status": "response",
+  "request": {
+    "model": "nemotron-3-super-120b-a12b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "For this fictional respondent exercise, answer as the person described. Use the supplied background facts. Answer the question with YES or NO only.\n\nFictional persona:\nA fictional customer who gives particular attention to convenience, is a frequent user of digital shopping services, and is considering the service for commuting. Form an answer from the supplied facts; no answer is predetermined.\n\nCommon background:\nThis is an invented teaching example. A retailer offers an optional free shopping assistant. It suggests products using your purchase history and saves time when making a shopping list. The retailer stores the history for 12 months. You may delete it and turn the assistant off. The retailer does not sell this history to other companies."
+      },
+      {
+        "role": "user",
+        "content": "Would the shopping assistant make planning your shopping more convenient?"
+      }
+    ],
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "max_tokens": 50,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "accepted": true,
+  "data_origin": "dry_run",
+  "base_url": null,
+  "response": {
+    "model": "offline-demonstration",
+    "id": "demo-20dd85d2259c",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "NO"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  "validation_issue": null,
+  "answer": 0,
+  "fatal": false,
+  "completed_at": "2026-12-08T04:41:30.433988+00:00",
+  "retry_not_before": 0
+}

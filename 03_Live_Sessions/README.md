@@ -28,3 +28,7 @@ The proposal and report with deck are team work. Discussions, practice, oral def
 Presentations last ten minutes per team; defenses last five minutes per student. For 22 students and seven or eight teams, reserve a 30-minute overflow block alongside the two Week 8 meetings. The regular meetings allocate 160 minutes to assessed slots; seven teams need 180 minutes and eight need 190. The instructor must post every team and individual slot, including the overflow block.
 
 The decks follow the established Marketing Analytics reference style: parchment background, dark blue text, orange rules, large labels, and editable tables/charts. Guides reproduce the data and describe images for accessibility. Speaker notes contain activity instructions, evidence qualifications, and sources. [Practice data and Python](../06_Python/M5_6_Agency_Practice.md) support the agency workshops.
+
+## Assessment Examples and Preparation
+
+The guides include supplemental workshop guidance for the existing activities. Use the current [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) for early-access readings and the final submission sequence. Students submit the team package before presenting, then complete the defense and reflection. The examples and checkpoints fit the existing meetings and add no graded task.

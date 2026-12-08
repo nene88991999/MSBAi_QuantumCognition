@@ -100,3 +100,9 @@ Christian List, [Decision Theory Presupposes Free Will](https://philpapers.org/a
 ## Assessment Reminder
 
 Use the existing workshop output for this week’s brief peer check-in. After the first meeting, post the reflection; before the second, respond constructively to a classmate; then record a short follow-through note. The check-in is worth 1.5%, with full instructions in [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).
+
+## Assessment Workshop Guidance
+
+During the existing recommendation-writing activity, read the sample retailer paragraph in the Project Templates and Collection Guide. Ask students to identify whose reasons matter, what control is proposed, the outcome used to assess benefit, and the human or valuation evidence still needed. Then revise their own recommendation. This exercise adds no collection arm.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

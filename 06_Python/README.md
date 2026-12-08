@@ -64,3 +64,9 @@ Complete `M3A2_Audit_Practice.ipynb` individually. Use `M1_4_Project_Audit_Start
 ## Agency Practice for Weeks 5 and 6
 
 [Guide, code, and constructed data](M5_6_Agency_Practice.md) · [Notebook](notebooks/M5_6_Agency_Practice.ipynb). The exercise is ungraded and does not change the frozen project collection.
+
+## Check a Ready-Made Output Folder
+
+The [one-persona offline example](examples/one_persona_dry_run/README.md) contains all six conditions and their raw paths. Inspect it or run its short validation before creating credentials. Its constructed answers are Tier 1 and cannot serve as a main project submission.
+
+Start M3A2 practice in Week 2 if useful for the proposal, and complete it before the Week 3 clinic. The [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) links the early readings and submission sequence. The [collection guide](../02_Assessments/M1_4_Project_Templates_and_Collection_Guide.md#persona-cluster-bootstrap-a-short-reference) explains why the project bootstrap keeps all six records for each persona together.

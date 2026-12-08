@@ -14,11 +14,19 @@ A detection explanation treats a question as revealing a judgment already formed
 
 3. Choose one pattern from Module 1: an order effect, a direct response outside the range of assessed response rates, or a failure of one fixed joint description across contexts. Explain the chosen pattern in ordinary language. Describe the observations needed to test it; do not claim a violation from an anecdote.
 
-4. Name one plausible alternative explanation, such as learning new information or differences between respondent groups. Propose a comparison that would help distinguish the explanations, and say what you would conclude from a small, precise result.
+4. Name one plausible alternative explanation, such as learning new information or differences between respondent groups. Propose a comparison that would help distinguish the explanations. Explain what you would conclude if the difference were small and measured precisely enough to rule out a managerially important change. A qualitative explanation is sufficient in Week 1; you do not need to calculate an interval.
+
+## Worked Example and Quick Practice
+
+Imagine a retailer deciding whether to ask about convenience before privacy when offering a shopping assistant. A detection explanation predicts that reversing the same two questions leaves the final choice unchanged because the relevant judgment is already formed. A construction explanation allows the first answer to change what the shopper considers next. Compare convenience-first and privacy-first groups with the same facts, wording, and final choice question. Learning different facts would be a rival explanation, so give both groups all the facts before either sequence.
+
+If a sufficiently precise comparison rules out a difference large enough to matter to the retailer, keeping the current order may be reasonable for that tested setting. This is an invented illustration, not evidence about a company. Your post still needs a real setting and a public source.
+
+Before drafting, take two minutes to name the decision, the one procedural change, and the observation that would change your recommendation. Use the existing M1S1 discussion-writing time to check those three answers. This practice is ungraded.
 
 ## Submission
 
-Post 300–400 words in the Canvas discussion and write one substantive peer response of about 100–150 words. Sources and a brief AI disclosure may sit outside the word count. Use the exact dates shown in Canvas; allow time to respond to a classmate.
+Post 300–400 words in the Canvas discussion and write one substantive peer response of about 100–150 words. Sources and a brief AI disclosure may sit outside the word count. Use the two deadlines in Canvas. Plan to post your initial contribution at least 24 hours before the peer-response deadline so classmates have time to read and respond.
 
 ## Peer Response and Assessment
 

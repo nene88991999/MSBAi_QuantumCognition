@@ -8,3 +8,9 @@ __pycache__/
 data/local/
 collection_outputs/
 *.key
+
+# Collector output folders (keep required records in the approved private submission).
+collection_runs/
+audit_outputs/
+*api_key*
+*credentials*

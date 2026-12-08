@@ -103,3 +103,8 @@ Resolve pilot issues and freeze the plan in Week 4.
 
 One team submission identifies every member and includes AI Attribution and contribution records. Exact dates are posted in Canvas. Full collection begins in Week 5 after the Week 4 freeze. This eight-week schedule supersedes the earlier four-week calendar; grading is governed by the confirmed assessment policy.
 
+## Assessment Workshop Guidance
+
+Use the assessment roadmap to open the early Module 3 readings and M3A2 notebook. Teams can complete a supplied-data run before the Week 3 clinic. Review the collection guide’s hypothetical decision-rule table and have teams justify their own thresholds. The actual project continues to use the six-condition frame-order design, even when an individual Discussion 2 post explored slate order.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

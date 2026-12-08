@@ -80,3 +80,9 @@ Week 5 opens the collection window. Week 6 closes it. Week 7 supports analysis a
 ## Assessment Reminder
 
 Use the existing workshop output for this week’s brief peer check-in. After the first meeting, post the reflection; before the second, respond constructively to a classmate; then record a short follow-through note. The check-in is worth 1.5%, with full instructions in [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).
+
+## Assessment Workshop Guidance
+
+Verify the Week 4 two-persona, 30-call technical pilot and preserve the dated freeze. Confirm that all teammates can locate the saved inputs and logs. Review the roadmap: main collection closes in Week 6. The teaching team publishes Week 8 team and individual slots, the 30-minute overflow reserve, the pre-presentation upload deadlines, and the 48-hour reflection windows by the end of this week.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

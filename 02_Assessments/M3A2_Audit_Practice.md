@@ -20,6 +20,10 @@ The first simulator draws from one fixed joint distribution of A, B, and F, so c
 
 5. Complete the hand calculation on the next page. Then explain why model-generated results would support a Tier 2 claim, and identify the additional evidence needed for a claim about people.
 
+## Early Access for Proposal Planning
+
+You may start this supplied-data exercise in Week 2 while planning Project Part 1 (M2A2). Preview the Module 3 lectures on the intermediate judgment, panel types, and audit scope alongside the collection guide. Complete the exercise before the M3S2 proposal clinic in Week 3. Use its sample-size comparison to judge whether your proposed analysis could remain inconclusive. No model account or API key is needed.
+
 ## Submit
 
 Submit the executed .ipynb file through Canvas and include its repository link. Fill in the notebook’s short response sections, about 250–400 words in total. Bring one calculation or design question to the Week 3 proposal clinic (M3S2). Allow about 60–90 minutes.

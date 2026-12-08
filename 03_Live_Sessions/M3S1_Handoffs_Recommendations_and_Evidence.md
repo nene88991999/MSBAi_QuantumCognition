@@ -145,3 +145,9 @@ Bring the completed M3A2 run to the studio.
 ### Discussion and Work
 
 Give students individual writing time. The discussion brief specifies the post and peer response. The practice notebook is an ungraded checkpoint; it prepares the collection and analysis workflow.
+
+## Assessment Workshop Guidance
+
+Use the existing assessment-draft time for the M3A1 one-variable check and a brief team design checkpoint. Each team brings one page containing its questions, six conditions, sample and cost plan, and one decision rule. Flag one unresolved choice to bring to M3S2. This is feedback on work already in progress, with no separate grade or upload.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

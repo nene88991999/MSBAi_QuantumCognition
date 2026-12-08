@@ -22,3 +22,7 @@ Use the [Project Templates and Collection Guide](M1_4_Project_Templates_and_Coll
 The team presents for ten minutes, and each member completes a five-minute oral defense without live AI assistance or teammate prompting. Review the separate team and individual rubrics in M4A1. Each student writes their own reflection under its stated AI policy. The agency material informs the existing interpretation and recommendation criteria without requiring an additional collection arm. Week 7 critique also supplies the final peer check-in; do not duplicate the review.
 
 The [live-session guides](../03_Live_Sessions/README.md) specify preparation and the work to take away. Keep graded submissions, credentials, and raw interviews in approved private locations. The collector makes live model calls only when explicitly enabled; practice and analysis notebooks use supplied or saved records.
+
+## Assessment Roadmap and Worked Examples
+
+Use the [roadmap](M1_8_Assessment_Roadmap.md) for the assessment IDs, due weeks, early Module 3 resources, and final submission sequence. Each discussion brief now includes a short invented design example. The [collection guide](M1_4_Project_Templates_and_Collection_Guide.md) includes completed decision rules, a bootstrap reference, and an agency-to-recommendation paragraph. These examples prepare the existing assessments and add no graded task.

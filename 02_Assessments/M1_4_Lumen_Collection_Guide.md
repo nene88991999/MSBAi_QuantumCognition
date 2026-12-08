@@ -1,6 +1,6 @@
 # Collecting a Synthetic Panel with Lumen
 
-BADM 590 | Team Project Collection | November 29 2026
+BADM 590 | Team Project Collection | December 7 2026
 
 Your team will examine whether the order of questions changes an AI model's answers. Use the Lumen collection notebook to send the questions, preserve the responses, and prepare the input for the Project Audit Starter. Lumen is the campus model gateway; an API is the interface through which your Python code sends a request and receives a response.
 
@@ -8,13 +8,15 @@ The notebook makes the interview procedure explicit. You can inspect the exact m
 
 ## Set Up Your Workspace
 
-1. Download the course repository or package. Open its `06_Python` folder in VS Code. Keep `lumen_collector.py`, `lumen_example_config.json`, and the `notebooks` folder together.
+1. Open the course’s 06_Python folder in VS Code, keeping its helper, configuration, and notebooks together. Before creating a key or outputs, merge lumen_team_gitignore.example into .gitignore at the repository root. Check that .env, key files, collection_runs, and audit_outputs are excluded. Review staged files; ignore rules do not remove already tracked content.
 2. Select your Python interpreter and the Jupyter notebook kernel. If needed, install the VS Code Python and Jupyter extensions and run `python -m pip install ipykernel numpy`. The collector itself uses Python's standard library.
 3. Open `notebooks/M1_4_Lumen_Collection.ipynb`. Run it with `MODE = "dry_run"`. This produces constructed practice responses locally and requires no account or key. A completed dry run is a software check.
 4. Sign in to [Lumen](https://lumen.ncsa.illinois.edu/) using your university account. Check model access and your coin balance. In Profile, create your own API key. A key is a secret credential that lets code use your account.
 5. For the later live steps, enter the key only in the notebook's hidden input prompt. It remains in the running kernel. Restart the kernel when finished. Each teammate uses their own key; nominate one collector for the shared run to avoid duplicate collection.
 
 Keep the key out of code, notebook cells, screenshots, logs, and GitHub. Use fictional personas and approved public background facts. If a credential is exposed, revoke it in Lumen before creating a replacement.
+
+Before collecting, open 06_Python/examples/one_persona_dry_run/README.md for a ready-made path check. Its six records and 15 calls are constructed offline Tier 1 examples. They cannot serve as main project data.
 
 ## Follow the Course Schedule
 

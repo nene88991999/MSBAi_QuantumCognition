@@ -76,3 +76,8 @@ Carry implementation checks into the Week 4 pilot.
 
 The proposal is due at the end of Week 3; Canvas supplies the exact date. Main collection opens in Week 5. Finish with each member explaining one design choice and one condition that could change the interpretation.
 
+## Assessment Workshop Guidance
+
+In the replayable-record activity, open the supplied one-persona offline folder and follow a raw_file path. Its six condition records and 15 constructed calls are Tier 1 path examples. Keep the Week 4 live pilot separate. In peer review, use the collection guide’s decision-rule example and check whether the team has stated an action for an unresolved result.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

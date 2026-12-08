@@ -16,13 +16,19 @@ Cognitive asymmetry means that people and AI systems may produce judgments throu
 
 4. State the evidence tier. A simulation checks the calculation; model-generated responses describe the named model setup; a human study describes the sampled people under the tested conditions. Recommend one action or further test with an owner and a condition for reconsidering it.
 
+## Worked Example and Quick Practice
+
+Imagine a payment reviewer using an AI fraud summary. In one group the reviewer makes the final block-or-allow decision directly. In the other, the reviewer first answers “Does this payment look fraudulent?” and then makes the same final decision. Keep the transaction facts, AI summary, interface, and decision wording fixed. The intermediate judgment is the one design variable. Compare block rates and retain the interim answer, while treating extra deliberation time as a rival to examine.
+
+A model-only pilot would describe the named model under those prompts. A study with payment reviewers would be needed to evaluate the human workflow, and verified transaction outcomes would be needed to assess error costs. The example is invented. In the existing M3S1 writing time, underline your one changed variable and list two features you hold fixed. This practice is ungraded.
+
 ## Submission
 
-Post 300–400 words in the Canvas discussion and write one substantive peer response of about 100–150 words. Sources and a brief AI disclosure may sit outside the word count. Use the exact dates shown in Canvas; allow time to respond to a classmate.
+Post 300–400 words in the Canvas discussion and write one substantive peer response of about 100–150 words. Sources and a brief AI disclosure may sit outside the word count. Use the two deadlines in Canvas. Plan to post your initial contribution at least 24 hours before the peer-response deadline so classmates have time to read and respond.
 
 ## Peer Response and Assessment
 
-Identify one place where a peer’s conclusion reaches beyond the data they propose to collect. Rewrite that conclusion at the appropriate evidence tier and suggest the next comparison that would help the decision.
+Identify a conclusion that reaches beyond the proposed evidence, if one is present, and rewrite it at the appropriate evidence tier. If the conclusion is already well scoped, explain why its scope fits and suggest one useful next comparison or remaining assumption to examine. Support either response with a specific reason; you do not need to invent an overclaim.
 
 ## Use of AI
 

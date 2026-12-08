@@ -4,9 +4,13 @@ M4A2  |  Individual  |  10 points  |  10% of course  |  Week 8
 
 Explain one consequential change in your judgment during the project and the evidence that prompted it. Use a specific before-and-after example to show how your own reasoning developed within the team project. Identify your contribution and distinguish your judgment from the team’s shared conclusion.
 
+## Keep Brief Notes as the Project Develops
+
+After the proposal, Week 4 pilot, and Week 7 critique, save a few private sentences about one judgment, the evidence you considered, and what you retained or changed. Link the relevant plan, result, or commit. These optional notes prepare the memo and have no separate grade or upload requirement. Keep comments about named teammates in the confidential teammate evaluation.
+
 ## Write an 800 Word Memo
 
-1. State your initial judgment. Identify the company decision, your prediction, and the assumption that mattered most. Point to the dated Part 1 passage or design choice that records it. You may trace how the later agency or procedural-control discussions changed the claim you were prepared to make.
+1. State your initial judgment. Identify the company decision, your prediction, and the assumption that mattered most. Point to the dated Project Part 1 (M2A2) passage or design choice that records it. You may trace how the later agency or procedural-control discussions changed the claim you were prepared to make.
 
 2. Describe what challenged or refined that judgment. Use a result, design problem, rival explanation, or peer critique. Explain why it mattered, with one or two specific pieces of evidence.
 
@@ -17,6 +21,8 @@ Explain one consequential change in your judgment during the project and the evi
 ## Submission
 
 Enter the memo in Canvas. Aim for 800 words; 720–880 words is a reasonable working range. Cite the relevant part of the team project and any external source you use. Each student submits an independently written memo, including when team members discuss the same finding. References and a brief AI disclosure may sit outside the word count. Write a connected argument rather than a diary of tasks completed.
+
+Submit after your oral defense, using the Canvas deadline. The teaching schedule provides a 48-hour reflection window after the defense so you can use its feedback and spread the final workload. The teaching team posts the exact dates with the Week 8 slots. The sequence is M4A1 team submission, M4A3 defense, then M4A2 reflection; the IDs remain unchanged.
 
 ## Reflection Rubric
 

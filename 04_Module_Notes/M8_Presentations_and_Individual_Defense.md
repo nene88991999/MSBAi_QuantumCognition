@@ -25,3 +25,7 @@ One member submits the shared report, deck, executed notebook, data location, an
 Each student writes the [individual reflection](../02_Assessments/M4A2_Reflection.md), worth 10%, by the end of Week 8. Explain an initial judgment, the evidence considered, a revision or justified retention, and your contribution and verification. The submitted prose must be your own under the brief’s AI Assessment Scale level 1 rule. You may use the later agency discussions to explain why you narrowed or retained an interpretation.
 
 Read the short Module 8 conclusion and the course conclusion after the final work. The same habits apply to future decisions: define the comparison, make the assumptions explicit, examine alternatives, and preserve the evidence behind a revision.
+
+## Preparing and Using Your Materials
+
+Review the [sample defense questions and permitted materials](../02_Assessments/M4A1_Project_Part_2.md#prepare-for-the-individual-oral-defense). You may consult the submitted team report, deck, notebook, saved outputs, frozen plan, and brief notes. Explain the full audit independently. Submit the team package at least 24 hours before presenting; write the individual reflection after the defense using its 48-hour window and exact Canvas deadline.

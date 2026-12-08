@@ -1,26 +1,28 @@
 # Project Part 2 Audit Report and Client Presentation
 
-M4A1 team report 20 points  |  M4A3 individual defense 20 points  |  Week 8
+M4A1  |  Team Report and Deck  |  20 points  |  20% of course  |  Week 8
 
-Run the design you proposed, report what the model produced, and recommend the next action the evidence supports. Explain how your judgment changed from Part 1. A carefully documented small, contradictory, or inconclusive result can earn full credit.
+Run the design you proposed, report what the model produced, and recommend the next action the evidence supports. Explain how your judgment changed from Project Part 1 (M2A2). A carefully documented small, contradictory, or inconclusive result can earn full credit.
 
 The shared team report and deck count for 20% of the full course. Each student’s oral defense counts separately for 20% and, with the 10% reflection, forms the 30% individual project. The proposal is due in Week 3, the collection plan freezes in Week 4, collection runs in Weeks 5–6, and analysis and peer critique take place in Week 7.
+
+M4A3  |  Individual Oral Defense  |  20 points  |  20% of course  |  Week 8
 
 ## Required Deliverables
 
 1. One team audit report of about 1,500–2,000 words, excluding tables, sources, and logs. Start with the company decision and recommendation, then explain the design, results, rival, evidence tier, and limits that affect the action.
 
-2. An executed notebook with its data and raw-response records, organized in the team’s approved private submission repository. Include a short README explaining how to reproduce the results, the software requirements, and the location of the frozen Part 1 design.
+2. An executed notebook with its data and raw-response records, organized in the team’s approved private submission repository. Include a short README explaining how to reproduce the results, the software requirements, and the location of the frozen Project Part 1 (M2A2) design.
 
-3. One team deck of 6–10 readable slides and a ten-minute team presentation. Each member then completes a separate five-minute oral defense. Include the decision, frames and design, results with uncertainty, rival checks, recommendation, and revision from Part 1.
+3. One team deck of 6–10 readable slides and a ten-minute team presentation. Each member then completes a separate five-minute oral defense. Include the decision, frames and design, results with uncertainty, rival checks, recommendation, and revision from Project Part 1 (M2A2).
 
-4. Shared AI Attribution and contribution logs, plus a revision record comparing the final design and interpretation with Part 1. Retain invalid responses, retries, exclusions, and raw outputs so the analysis can be reconstructed.
+4. Shared AI Attribution and contribution logs, plus a revision record comparing the final design and interpretation with Project Part 1 (M2A2). Retain invalid responses, retries, exclusions, and raw outputs so the analysis can be reconstructed.
 
 ## Submission and Presentation
 
-One member submits the team report, deck, logs, and executed .ipynb notebook in Canvas by the end of Week 8, listing all team members. Include the repository URL and commit identifier containing the supporting data and raw records. Present at the team’s assigned time in Canvas. Use the approved private repository and give the instructor access. Each student receives a separate oral-defense score.
+One member submits the team report, deck, logs, and executed .ipynb notebook in Canvas at least 24 hours before the team’s assigned Week 8 presentation, listing all members. Include the approved private repository URL and the exact commit containing the supporting data and raw records, and give the instructor access. Presentations use that submitted version. Preserve later corrections separately with a dated explanation. Follow the exact submission and presentation times posted in Canvas.
 
-Use the two required panels from Part 1: the isolated-item baseline and the constructed sequential panel. Add the direct and assessed conditions for interference. Run the Tier 1 practice before analyzing model outputs. If access or data collection fails, document the problem and contact the instructor for an alternative; simulated records must remain labeled Tier 1.
+Follow the frozen Project Part 1 (M2A2) plan: the isolated-item baseline and constructed sequential panel, plus the direct and assessed conditions already specified for interference. Complete the Week 4 technical pilot and close main collection in Week 6. Run the Tier 1 practice before analyzing model outputs. If access or collection fails, document the problem and contact the instructor for an alternative; simulated records remain labeled Tier 1.
 
 ## Analysis and Recommendation
 
@@ -40,6 +42,10 @@ Use the two required panels from Part 1: the isolated-item baseline and the cons
 
 If a conditional group is empty or the sample is too small for a stable interval, report that limitation and narrow the conclusion. Do not invent the missing statistic or change thresholds after seeing the results.
 
+## Analysis and Recommendation Support
+
+The Project Templates and Collection Guide includes a short persona-cluster bootstrap explanation, a repository submission check, and a sample paragraph connecting agency and consumer interests to a business action. Use them during the Week 7 studio. State which evidence your own recommendation requires; adding philosophical vocabulary by itself does not strengthen a claim.
+
 ## Team Report and Deck Rubric
 
 | Criterion | Points | Evidence for Full Credit |
@@ -48,7 +54,7 @@ If a conditional group is empty or the sample is too small for a stable interval
 | Calculations and Uncertainty | 6 | Uses correct counts and denominators, computes all three statistics and the bracket contrasts, and uses a defensible bootstrap with transparent missing-data treatment. |
 | Interpretation and Rival | 5 | Reads the results jointly, applies precommitted thresholds, tests the rival, and keeps model evidence separate from claims about people. |
 | Recommendation and Deck | 3 | Connects the evidence to an action, owner, review condition, and next human validation step; presents a clear 6–10 slide deck within ten minutes. |
-| Revision and Attribution | 2 | Documents changes from Part 1 and their evidence, with complete AI Attribution and member contribution records. |
+| Revision and Attribution | 2 | Documents changes from Project Part 1 (M2A2) and their evidence, with complete AI Attribution and member contribution records. |
 
 Total: 20 points. Score each criterion using the anchors below; half points may be used. The direction of your finding does not affect the score.
 
@@ -64,7 +70,7 @@ Use the existing Week 7 critique for the peer check-in. In Week 8, submit the se
 
 Each member answers questions about the entire audit. Prepare one explanation of the design and records, one calculation with its denominator and uncertainty, and one interpretation connecting evidence to action. The five-minute defense samples all three areas. The instructor uses comparable core prompts and may ask a brief follow-up about the team’s evidence. Prepare beyond your assigned task. Answer without live AI assistance or teammate prompting. Clear reasoning earns credit regardless of speaking style or agreement with the instructor’s preferred conclusion.
 
-Allow ten minutes per team plus five minutes per student. Presentations and individual defenses take place across the two Week 8 meetings and any posted overflow block. Follow the individual slots in Canvas and prepare to explain the entire audit.
+Your team presents for ten minutes. Its members then complete their five-minute defenses in the posted order. The two Week 8 meetings and a posted overflow block accommodate all slots. Follow your individual time in Canvas; a slot moved to overflow is identified there in advance.
 
 | Criterion | Points | Evidence for Full Credit |
 | --- | --- | --- |
@@ -76,7 +82,19 @@ Total: 20 points. Score each criterion using the anchors below; half points may 
 
 Full credit: accurate, complete, and supported. About three quarters: sound reasoning with a minor omission. About half: a substantial omission or error weakens the argument. About one quarter: a relevant attempt with little support. Zero: absent or unrelated. Apply these anchors within each criterion, rather than counting words mechanically.
 
-Score each student’s own answers separately under M4A3, worth 20 points and 20% of the course. The shared team report and deck receive their own 20-point M4A1 score. The reflection is scored separately under M4A2. Use the common core questions and criterion weights for every student.
+Your answers receive an individual M4A3 score out of 20, worth 20% of the course. The team report and deck receive a separate M4A1 score out of 20, and your reflection receives an M4A2 score out of 10. These retained IDs identify tasks, not their chronological order: team submission, presentation and defense, then reflection.
+
+## Prepare for the Individual Oral Defense
+
+You may consult your team’s submitted report, deck, executed notebook, saved results, frozen plan, and brief personal notes. Have the relevant files open before your slot. Explain the reasoning yourself and be ready to locate the record or calculation. Live AI help, teammate prompting, and new model collection are not permitted during the defense. You do not need to memorize code or reproduce a long calculation from memory.
+
+Design and Records: Why does an isolated question start with a fresh history? Where do your records show the actual earlier answer in a constructed interview?
+
+Calculations and Uncertainty: What are the numerator and denominator of one reported rate? Why does the bootstrap keep all six records for a persona together?
+
+Interpretation and Action: What would change your recommendation if q were small but imprecise? What human evidence would be needed before calling an interface change beneficial or supportive of user control?
+
+Use these questions to rehearse locating evidence and explaining it in plain language. The instructor selects comparable questions from the three rubric areas and may ask a short follow-up. A well-supported small or unresolved finding can earn full credit.
 
 ## Use of AI
 

@@ -63,6 +63,27 @@ class CollectorTests(unittest.TestCase):
     def attempts(self):
         return [json.loads(p.read_text()) for p in sorted((self.out/'attempts').glob('*.json'))]
 
+    def test_single_persona_dry_run_is_offline_and_not_project_data(self):
+        self.config['personas'] = self.config['personas'][:1]
+        summary = lc.collect(self.config, self.out, mode='dry_run', transport=self.client)
+        self.assertEqual((summary['personas'], summary['interviews'], summary['attempts']), (1, 6, 15))
+        self.assertEqual(self.client.calls, [])
+        self.assertEqual(lc.check_export(self.out)['personas'], 1)
+        records = json.loads((self.out/'dry_run_interviews.json').read_text())
+        self.assertTrue(all(row['data_origin'] == 'dry_run' for row in records))
+        self.assertFalse((self.out/'interviews.json').exists())
+        with self.assertRaises(ValueError):
+            audit.validate_records(records, require_raw=True, base_dir=self.out)
+
+    def test_single_persona_live_collection_is_rejected(self):
+        self.config['personas'] = self.config['personas'][:1]
+        for mode in ('pilot', 'main'):
+            with self.subTest(mode=mode), self.assertRaisesRegex(ValueError, 'at least two'):
+                lc.collect(self.config, self.out, mode=mode, transport=self.client,
+                           model_and_settings_approved=True)
+        self.assertEqual(self.client.calls, [])
+        self.assertFalse(self.out.exists())
+
     def test_360_calls_correct_context_and_audit_export(self):
         summary = self.run_main()
         self.assertEqual((summary['personas'], summary['interviews'], summary['attempts']), (24, 144, 360))

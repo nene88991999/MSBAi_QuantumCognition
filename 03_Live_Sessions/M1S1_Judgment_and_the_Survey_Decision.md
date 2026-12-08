@@ -172,3 +172,9 @@ Bring the decision statement to Project Studio 1.
 ### Discussion and Work
 
 Exit note: identify the benchmark, its assumption, and your next evidence-gathering step. This is workshop progress, not a new graded submission.
+
+## Assessment Workshop Guidance
+
+During the existing discussion-writing activity, use the invented retailer example in M1A1. Give students two minutes to name the decision, the one procedural change, and the result that would change their recommendation. Week 1 requires a qualitative explanation of a small, precise result; interval calculation comes later.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

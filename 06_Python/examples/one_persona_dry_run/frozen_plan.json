@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "collector_sha256": "bdd91f837e4e744cfe50efc246bd4643eba7e7967bca12ee6ad180cbbc21eaaa",
+  "mode": "dry_run",
+  "config": {
+    "model": "nemotron-3-super-120b-a12b",
+    "system_instruction": "For this fictional respondent exercise, answer as the person described. Use the supplied background facts. Answer the question with YES or NO only.",
+    "background": "This is an invented teaching example. A retailer offers an optional free shopping assistant. It suggests products using your purchase history and saves time when making a shopping list. The retailer stores the history for 12 months. You may delete it and turn the assistant off. The retailer does not sell this history to other companies.",
+    "questions": {
+      "A": "Would the shopping assistant make planning your shopping more convenient?",
+      "B": "Would you be comfortable with the retailer storing this purchase history for 12 months?",
+      "F": "Would you choose to enable this shopping assistant?"
+    },
+    "personas": [
+      {
+        "persona_id": "example_01",
+        "description": "A fictional customer who gives particular attention to convenience, is a frequent user of digital shopping services, and is considering the service for commuting. Form an answer from the supplied facts; no answer is predetermined."
+      }
+    ],
+    "settings": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "max_tokens": 50,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "schedule_seed": 20270119,
+    "max_attempts_per_question": 3,
+    "max_total_attempts": 15,
+    "max_coins_per_run": 0.25,
+    "example_only": true
+  },
+  "schedule": [
+    {
+      "persona_id": "example_01",
+      "condition": "isolated_BA",
+      "interview_id": "example_01_isolated_BA"
+    },
+    {
+      "persona_id": "example_01",
+      "condition": "direct",
+      "interview_id": "example_01_direct"
+    },
+    {
+      "persona_id": "example_01",
+      "condition": "assessed",
+      "interview_id": "example_01_assessed"
+    },
+    {
+      "persona_id": "example_01",
+      "condition": "constructed_BA",
+      "interview_id": "example_01_constructed_BA"
+    },
+    {
+      "persona_id": "example_01",
+      "condition": "isolated_AB",
+      "interview_id": "example_01_isolated_AB"
+    },
+    {
+      "persona_id": "example_01",
+      "condition": "constructed_AB",
+      "interview_id": "example_01_constructed_AB"
+    }
+  ]
+}

@@ -53,3 +53,9 @@ The two regular meetings provide 160 minutes of presentation and defense time, a
 ## Assessment Reminder
 
 The team report/deck and individual oral defense each contribute 20%; the individual reflection contributes 10%. Submit the separate confidential teammate evaluation (4%) through the instructor-only Canvas assignment. See [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).
+
+## Assessment Workshop Guidance
+
+Use the team package submitted at least 24 hours before the assigned presentation. Members defend immediately after the team talk in the posted order unless a named slot is assigned to overflow. Students may consult their own submitted materials and brief notes. Preserve any later correction as a dated revision; the submitted version remains identifiable. The individual reflection follows the defense with a 48-hour writing window and the exact Canvas deadline.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

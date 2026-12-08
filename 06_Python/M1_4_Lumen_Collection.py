@@ -9,6 +9,9 @@
 # 
 # Open the whole `06_Python` folder in VS Code. Keep this notebook, `lumen_collector.py`, and the configuration together. Select a Python kernel; install `ipykernel` if needed. No external API client library is required.
 
+# 
+# Before running cells or creating an API key, merge `lumen_team_gitignore.example` into `.gitignore` at your working repository root. Confirm that `.env`, key files, `collection_runs/`, and `audit_outputs/` are excluded. Inspect staged files before each commit; ignore rules do not remove files already tracked. The ready-made offline sample in `examples/one_persona_dry_run` demonstrates the output paths without a key.
+
 # %%
 from pathlib import Path
 import copy

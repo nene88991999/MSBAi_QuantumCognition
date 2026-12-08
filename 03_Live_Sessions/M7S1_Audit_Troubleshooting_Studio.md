@@ -81,3 +81,9 @@ Week 7 Session 2 uses peer critique of the report and deck. The team should brin
 ## Assessment Reminder
 
 The existing report/deck critique and revision log supply the Week 7 peer check-in (1.5%). Summarize the critique, your constructive response, and the revision or reason for retaining the original analysis. A second review is not required. See [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).
+
+## Assessment Workshop Guidance
+
+Use the collection guide’s persona-cluster bootstrap reference when checking uncertainty. Keep all six records together for each sampled persona and retain repeated bootstrap selections. Use its repository check to reproduce the analysis from saved records without new API calls. Sparse conditional groups may require an unresolved conclusion.
+
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

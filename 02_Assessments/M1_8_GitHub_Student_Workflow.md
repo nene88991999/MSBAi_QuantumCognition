@@ -60,3 +60,7 @@ Use the [Project Templates and Collection Guide](M1_4_Project_Templates_and_Coll
 The [team repository starting files](../08_Team_Repository_Template/README.md) provide folders for individual reasoning, shared work, and review records. Wait for your assigned private repository; the course package does not create one. Follow the program’s student guide for access and VS Code setup. Keep raw model records in the approved private evidence location and identify that location in the repository README.
 
 Use issues, reviews, and contribution records to explain substantive work, including paired work and discussions. The peer-engagement grade rewards specific reflection and constructive feedback. Commit totals do not determine grades. Submit named teammate evaluations only through the instructor-only Canvas assignment, never through a repository, issue, or pull request.
+
+## Check the Submission Before the Presentation
+
+Use the [collection guide’s repository check](M1_4_Project_Templates_and_Collection_Guide.md#repository-submission-check). Keep the completed run folder intact, rerun the analysis from saved inputs, and submit the private repository URL plus the exact commit at least 24 hours before your team’s Week 8 presentation. Preserve any later correction as a new dated revision so the submitted version remains identifiable.

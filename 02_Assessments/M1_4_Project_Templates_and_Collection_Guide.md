@@ -30,6 +30,21 @@ State the direction you predict for F when A and B are reversed. Name the strong
 
 Record the meaningful F difference and the q tolerance in percentage points. State the planned action for a small precise result, a meaningful result, a failed model prediction, and an unresolved result. Response: [write here].
 
+## Worked Decision Rules
+
+Consider an invented retailer testing convenience-first versus privacy-first questions about a shopping assistant. Let F denote enabling the assistant. For this illustration only, the team treats 5 percentage points as a meaningful F difference and sets a separate q tolerance of ±5 points. Actual teams justify both choices before collection. The rows below are alternative possible results, not observations or power forecasts. All numbers are percentage points.
+
+The strongest rival in this example is answer carryover: a respondent tries to stay consistent with an earlier answer. The planned check compares the F order effect in constructed interviews with the corresponding isolated-item baseline. Carryover predicts a larger difference when earlier answers remain available. That pattern also fits other state-updating explanations, so this check alone cannot identify the mechanism. The table applies this rival check to the required panels.
+
+| Possible Result | Intervals and Bracket Check | Planned Action and Rival |
+| --- | --- | --- |
+| Small and precise | 95% F interval: [−2, 2]. 95% q interval: [−3, 3]. Both direct-minus-conditional intervals include zero. | Keep the current order for this tested setup. No resolved bracket violation. Check the planned answer-carryover prediction before generalizing. |
+| Meaningful; q within tolerance | 95% F: [8, 16]. 95% q: [−3, 3]. 97.5% direct-minus-conditional intervals: [2, 10] and [9, 17]. | Order matters in the model panel; direct responses exceed both conditional rates. Examine the answer-carryover rival. Recommend human validation before rollout. |
+| q outside tolerance | 95% F: [7, 15]. 95% q: [7, 11]. Both direct-minus-conditional intervals include zero. | The restricted QQ prediction fails this check. Revise that model claim and examine the planned carryover test. A broader process-dependent explanation remains possible. |
+| Unresolved | 95% F: [−12, 18]. 95% q: [−10, 12]. A conditional group is empty, so a bracket interval is unavailable. | Report an unresolved verdict. Check coding and the sample plan; seek approval for further collection if feasible. The rival is also unresolved. |
+
+Read each interval against its own frozen threshold. An interval spanning zero may also include important effects. Practical agreement with q requires an interval contained within its tolerance; a small q does not identify a quantum mechanism. A supported bracket violation requires both adjusted direct-minus-conditional intervals to lie strictly on the same side of zero. Bracket evidence can change the interpretation even when the F order effect is small. These checks have no single joint 95% guarantee; if different parts remain unresolved, retain that qualification in the recommendation.
+
 ## Six Conditions for the Audit
 
 A and B are the two framing questions; F is the final decision question. Every condition receives the same background information and uses the same coding. Each persona has a fresh interview in every condition. Randomize the run schedule so condition is not confounded with time or model changes.
@@ -89,19 +104,33 @@ The fixed-rate benchmark assumes the assessed response rates carry over to direc
 
 For the provided matched design, resample persona IDs with replacement and retain all six records for each selected ID. This preserves answer pairs and cross-condition links. A 95% interval is a property of a repeated-sampling procedure under its assumptions. For model outputs, the interval describes the chosen resampling scheme and tested grid; it does not quantify uncertainty about human customers.
 
+## Persona-Cluster Bootstrap: A Short Reference
+
+A cluster is the six-record block belonging to one fictional persona. With 24 complete personas, one bootstrap draw selects 24 persona IDs with replacement and carries every selected persona’s six records into the calculation. If a persona is selected twice, its whole block contributes twice. For example, a three-persona draw might select P2, P2, P1; P3 is absent from that draw. Do not drop repeated selections or sample the six conditions separately.
+
+Recalculate F differences, q, the direct and assessed comparison, and bracket contrasts from each draw. The supplied starter uses 95% pointwise percentile intervals for the main statistics and 97.5% intervals for each of the two bracket contrasts. The latter adjustment targets approximately 95% simultaneous coverage for that pair only. Check the draw count and seed recorded in your run. Sparse subgroups can leave intervals unavailable; adding bootstrap draws does not create new response information.
+
+This procedure preserves dependence within the tested persona grid. It does not turn fictional descriptions into a representative sample of customers. Use the Project Audit Starter for the shared audit and keep the individual M3A2 practice separate. In your defense, be ready to point to the persona ID, condition, denominator, and saved input behind a result.
+
 ## Report and Log Templates
 
 ## Report Outline
 
 1. Decision and recommendation: name the company action, owner, and condition for review.
 
-2. Design: identify the model setup, persona grid, questions, conditions, sample sizes, coding, and departures from Part 1.
+2. Design: identify the model setup, persona grid, questions, conditions, sample sizes, coding, and departures from Project Part 1 (M2A2).
 
 3. Results: provide counts, answer tables, main effects, q, direct and assessed rates, interference, bracket contrasts, and intervals. Interpret them against the frozen rules.
 
 4. Rival and scope: report the rival check, state the evidence tier, and identify what a human validation study would need to establish.
 
 5. Revision: explain one retained or changed judgment and the evidence supporting it. Link the detailed logs and reproducible notebook.
+
+## Agency and Consumer Interests in a Recommendation
+
+The following is an illustrative paragraph about the same invented retailer. It describes a possible Tier 2 finding, not collected evidence: “In our model panel, the order of convenience and privacy questions changed the enablement rate under the saved prompts. We recommend that the product owner test a screen that lets people review both considerations and decline or revise their choice. Our agency criterion is whether users can act on reasons they endorse and can effectively revise or refuse the recommendation. A human comparison would need to examine understanding, reasons for choosing, and whether the controls work in practice. Higher enablement alone would not establish improved consumer welfare. That claim also requires evidence about benefits, privacy costs, and how users value those consequences. Review the interface decision after that human comparison.”
+
+Adapt the reasoning to your own decision. State the affected person, the control or reason that matters, the outcome used to judge benefit, and the evidence needed. This interpretation uses the existing project results and adds no collection arm.
 
 ## AI Attribution Log Entry
 
@@ -149,10 +178,16 @@ The input file is a JSON list of interview records. Use the following fields for
 | --- | --- |
 | interview_id | Unique text identifier for this condition interview |
 | persona_id | Same identifier for the same fictional persona across all six conditions |
-| condition | One of the six exact condition codes on page 2 |
+| condition | One of the codes under Six Conditions for the Audit |
 | A and B | 0 or 1 when asked; null when not asked |
 | F | 0 or 1 in every condition |
 | raw_file | Relative path to the saved raw interview JSON file |
+
+## Repository Submission Check
+
+Keep the completed main-run folder intact so each raw_file path resolves from interviews.json. Rerun the analysis from saved records; submission does not require new API calls. In the approved private repository, include the frozen Project Part 1 plan, executed notebook and outputs, report/deck, and attribution, contribution, and revision logs. The README names the evidence tier, input path, software, and run steps. Verify that the instructor has access and submit the repository URL plus exact commit identifier in Canvas.
+
+Before committing, inspect the staged changes for keys, personal data, unintended raw outputs, and named teammate evaluations. The collection guide’s setup begins with .gitignore, but an ignore rule does not remove a file already tracked. Use the GitHub Student Workflow for the commit and review steps. The one-persona sample in 06_Python/examples/one_persona_dry_run shows the output layout using offline constructed responses only; it cannot be submitted as model evidence.
 
 ## Suggested Repository Contents
 
