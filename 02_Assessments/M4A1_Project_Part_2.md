@@ -1,10 +1,10 @@
 # Project Part 2 Audit Report and Client Presentation
 
-M4A1  |  Team Report and Deck  |  20 points  |  20% of course  |  Week 8
+M4A1  |  Team Report, Deck, and Recorded Presentation  |  20 points  |  20% of course  |  Week 7
 
 Run the design you proposed, report what the model produced, and recommend the next action the evidence supports. Explain how your judgment changed from Project Part 1 (M2A2). A carefully documented small, contradictory, or inconclusive result can earn full credit.
 
-The shared team report and deck count for 20% of the full course. Each student’s oral defense counts separately for 20% and, with the 10% reflection, forms the 30% individual project. The proposal is due in Week 3, the collection plan freezes in Week 4, collection runs in Weeks 5–6, and analysis and peer critique take place in Week 7.
+The shared team report, deck, and recorded presentation count for 20% of the full course. Each student’s oral defense counts separately for 20% and, with the 10% reflection, forms the 30% individual project. The proposal is due in Week 3, the collection plan freezes in Week 4, collection runs in Weeks 5–6, and analysis and peer critique take place in Week 7.
 
 M4A3  |  Individual Oral Defense  |  20 points  |  20% of course  |  Week 8
 
@@ -14,15 +14,15 @@ M4A3  |  Individual Oral Defense  |  20 points  |  20% of course  |  Week 8
 
 2. An executed notebook with its data and raw-response records, organized in the team’s approved private submission repository. Include a short README explaining how to reproduce the results, the software requirements, and the location of the frozen Project Part 1 (M2A2) design.
 
-3. One team deck of 6–10 readable slides and a ten-minute team presentation. Each member then completes a separate five-minute oral defense. Include the decision, frames and design, results with uncertainty, rival checks, recommendation, and revision from Project Part 1 (M2A2).
+3. One team deck of 6–10 readable slides and a ten-minute recorded team presentation, submitted by Sunday of Module 7. Each member completes a separate five-minute live oral defense in Module 8. Include the decision, frames and design, results with uncertainty, rival checks, recommendation, and revision from Project Part 1 (M2A2).
 
 4. Shared AI Attribution and contribution logs, plus a revision record comparing the final design and interpretation with Project Part 1 (M2A2). Retain invalid responses, retries, exclusions, and raw outputs so the analysis can be reconstructed.
 
 ## Submission and Presentation
 
-One member submits the team report, deck, logs, and executed .ipynb notebook in Canvas at least 24 hours before the team’s assigned Week 8 presentation, listing all members. Include the approved private repository URL and the exact commit containing the supporting data and raw records, and give the instructor access. Presentations use that submitted version. Preserve later corrections separately with a dated explanation. Follow the exact submission and presentation times posted in Canvas.
+Submit a draft report and deck before the Module 7 Project Studio as an ungraded submission. After the critique, revise the work. By Sunday of Module 7, one member submits the final report, deck, logs, executed .ipynb notebook, and records in Canvas, listing all members. Upload the ten-minute recorded team presentation separately by the same deadline. Include the approved private repository URL and exact submitted commit, and give the instructor access. Use this submitted version for your defense; preserve later corrections separately with a dated explanation. Canvas supplies exact deadlines and individual defense slots.
 
-Follow the frozen Project Part 1 (M2A2) plan: the isolated-item baseline and constructed sequential panel, plus the direct and assessed conditions already specified for interference. Complete the Week 4 technical pilot and close main collection in Week 6. Run the Tier 1 practice before analyzing model outputs. If access or collection fails, document the problem and contact the instructor for an alternative; simulated records remain labeled Tier 1.
+Follow the frozen Project Part 1 (M2A2) plan: the isolated-item baseline and constructed sequential panel, plus the direct and assessed conditions already specified for interference. Complete the Week 4 technical pilot, submit the frozen plan for Nathan’s approval, and wait for approval before main collection. Close main collection in Week 6. Run the Tier 1 practice before analyzing model outputs. If access or collection fails, document the problem and contact the instructor for an alternative; simulated records remain labeled Tier 1.
 
 ## Analysis and Recommendation
 
@@ -53,14 +53,14 @@ The Project Templates and Collection Guide includes a short persona-cluster boot
 | Execution and Records | 4 | Follows the frozen design, documents departures, preserves the two panel procedures and extra conditions, and supplies reproducible records. |
 | Calculations and Uncertainty | 6 | Uses correct counts and denominators, computes all three statistics and the bracket contrasts, and uses a defensible bootstrap with transparent missing-data treatment. |
 | Interpretation and Rival | 5 | Reads the results jointly, applies precommitted thresholds, tests the rival, and keeps model evidence separate from claims about people. |
-| Recommendation and Deck | 3 | Connects the evidence to an action, owner, review condition, and next human validation step; presents a clear 6–10 slide deck within ten minutes. |
+| Recommendation and Deck | 3 | Connects the evidence to an action, owner, review condition, and next human validation step; communicates the recommendation clearly in a 6–10 slide deck and ten-minute recorded presentation. |
 | Revision and Attribution | 2 | Documents changes from Project Part 1 (M2A2) and their evidence, with complete AI Attribution and member contribution records. |
 
 Total: 20 points. Score each criterion using the anchors below; half points may be used. The direction of your finding does not affect the score.
 
 Full credit: accurate, complete, and supported. About three quarters: sound reasoning with a minor omission. About half: a substantial omission or error weakens the argument. About one quarter: a relevant attempt with little support. Zero: absent or unrelated. Apply these anchors within each criterion, rather than counting words mechanically.
 
-This 20-point rubric determines the shared team score, worth 20% of the full course. Agency and welfare reasoning is assessed within the interpretation and recommendation criteria; no philosophical position is favored.
+The recorded presentation is assessed within the existing 20-point team Report and Deck rubric, under Recommendation and Deck (3 of 20 points). Its separate upload adds no points or weight. The individual oral defense remains 20 points. The team project totals 30%: proposal 10% and report, deck, and recorded presentation 20%. Agency and welfare reasoning is assessed within the interpretation and recommendation criteria; no philosophical position is favored.
 
 ## Peer Engagement and Confidential Feedback
 
@@ -70,7 +70,7 @@ Use the existing Week 7 critique for the peer check-in. In Week 8, submit the se
 
 Each member answers questions about the entire audit. Prepare one explanation of the design and records, one calculation with its denominator and uncertainty, and one interpretation connecting evidence to action. The five-minute defense samples all three areas. The instructor uses comparable core prompts and may ask a brief follow-up about the team’s evidence. Prepare beyond your assigned task. Answer without live AI assistance or teammate prompting. Clear reasoning earns credit regardless of speaking style or agreement with the instructor’s preferred conclusion.
 
-Your team presents for ten minutes. Its members then complete their five-minute defenses in the posted order. The two Week 8 meetings and a posted overflow block accommodate all slots. Follow your individual time in Canvas; a slot moved to overflow is identified there in advance.
+The team presentation is recorded and submitted by Sunday of Module 7. Each member completes a five-minute live defense in Module 8 during the Live Session, Project Studio, or additional office hours as enrollment requires. Follow your individual slot in Canvas.
 
 | Criterion | Points | Evidence for Full Credit |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ Total: 20 points. Score each criterion using the anchors below; half points may 
 
 Full credit: accurate, complete, and supported. About three quarters: sound reasoning with a minor omission. About half: a substantial omission or error weakens the argument. About one quarter: a relevant attempt with little support. Zero: absent or unrelated. Apply these anchors within each criterion, rather than counting words mechanically.
 
-Your answers receive an individual M4A3 score out of 20, worth 20% of the course. The team report and deck receive a separate M4A1 score out of 20, and your reflection receives an M4A2 score out of 10. These retained IDs identify tasks, not their chronological order: team submission, presentation and defense, then reflection.
+Your answers receive an individual M4A3 score out of 20, worth 20% of the course. The team report and deck receive a separate M4A1 score out of 20, and your reflection receives an M4A2 score out of 10. Submit the team package and recorded presentation in Module 7, complete the individual defense in Module 8, and submit the reflection by Sunday of Module 8.
 
 ## Prepare for the Individual Oral Defense
 

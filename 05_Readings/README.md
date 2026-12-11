@@ -1,6 +1,6 @@
 # Readings for Modules 1–8
 
-Begin with the [module notes](../04_Module_Notes/README.md), then use the introductory selections below. The collection includes contrasting explanations and technical extensions. Optional readings do not add assessment requirements; Canvas identifies any assigned selections. Publisher links may require university library access. Author manuscripts and open-access versions are linked where available.
+Read the [module notes](../04_Module_Notes/README.md) as preparation. Papers in the “Begin with” column are suggested readings; no additional papers are required. The list also offers optional technical extensions and contrasting explanations. Publisher links may require university library access. Author manuscripts and open-access versions are linked where available.
 
 ## Suggested Reading Path
 
@@ -25,7 +25,7 @@ Begin with the [module notes](../04_Module_Notes/README.md), then use the introd
 
 **Wang, Zheng, and Jerome R. Busemeyer (2013). “A Quantum Question Order Model Supported by Empirical Tests of an A Priori and Precise Prediction.” Topics in Cognitive Science, 5(4), 689–710.** [Publisher](https://doi.org/10.1111/tops.12040). Optional foundation for Module 2. Follow how the model produces a quantitative restriction before looking at the empirical comparison.
 
-**Wang, Zheng, Tyler Solloway, Richard M. Shiffrin, and Jerome R. Busemeyer (2014). “Context Effects Produced by Question Orders Reveal Quantum Nature of Human Judgments.” PNAS, 111(26), 9431–9436.** [Open-access article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4084470/) · [Author PDF](https://jbusemey.pages.iu.edu/quantum/PNAS2014.pdf). Core empirical example. Inspect the answer-pair tables and the QQ restriction. Separate the authors' broader interpretation from what agreement with that restriction alone establishes.
+**Wang, Zheng, Tyler Solloway, Richard M. Shiffrin, and Jerome R. Busemeyer (2014). “Context Effects Produced by Question Orders Reveal Quantum Nature of Human Judgments.” PNAS, 111(26), 9431–9436.** [Open-access article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4084470/) · [Author PDF](https://jbusemey.pages.iu.edu/quantum/PNAS2014.pdf). Suggested empirical example. Inspect the answer-pair tables and the QQ restriction. Separate the authors' broader interpretation from what agreement with that restriction alone establishes.
 
 **Yearsley, James M., and Jerome R. Busemeyer (2016). “Quantum Cognition and Decision Theories: A Tutorial.” Journal of Mathematical Psychology, 74, 99–116.** [University repository](https://openaccess.city.ac.uk/id/eprint/18714/) · [Author PDF](https://jbusemey.pages.iu.edu/quantum/YearselyBusemeyerJMP.pdf). Optional technical companion. Work alongside the probability and order notebooks. Focus first on states, projections, and sequential probabilities.
 
@@ -37,13 +37,13 @@ Begin with the [module notes](../04_Module_Notes/README.md), then use the introd
 
 ## Human-AI Decisions and Synthetic Respondents
 
-**Humr, Scott, and Mustafa Canan (2024). “Intermediate Judgments and Trust in Artificial Intelligence-Supported Decision-Making.” Entropy, 26(6), 500.** [Open-access article](https://www.mdpi.com/1099-4300/26/6/500). Core application for Module 3. Distinguish the intermediate judgment, the subsequent decision, and measured trust. Consider what would be needed to transfer the finding to a different workplace.
+**Humr, Scott, and Mustafa Canan (2024). “Intermediate Judgments and Trust in Artificial Intelligence-Supported Decision-Making.” Entropy, 26(6), 500.** [Open-access article](https://www.mdpi.com/1099-4300/26/6/500). Suggested application for Module 3. Distinguish the intermediate judgment, the subsequent decision, and measured trust. Consider what would be needed to transfer the finding to a different workplace.
 
 **Carroll, Micah D., Anca Dragan, Stuart Russell, and Dylan Hadfield-Menell (2022). “Estimating and Penalizing Induced Preference Shifts in Recommender Systems.” ICML, PMLR 162, 2686–2708.** [Paper and PDF](https://proceedings.mlr.press/v162/carroll22a.html). Optional application. Focus on the decision to evaluate and constrain a recommender's influence on preferences. Read the modeling assumptions before interpreting a proposed welfare measure.
 
 **Argyle, Lisa P., Ethan C. Busby, Nancy Fulda, Joshua R. Gubler, Christopher Rytting, and David Wingate (2023). “Out of One, Many: Using Language Models to Simulate Human Samples.” Political Analysis, 31(3), 337–351.** [Publisher](https://doi.org/10.1017/PAN.2023.2) · [Author preprint](https://arxiv.org/abs/2209.06899). Optional empirical reading. Identify the model, conditioning information, and human benchmark. Ask which aspects of a response distribution are being validated.
 
-**Bisbee, James, Joshua D. Clinton, Cassy Dorff, Brenton Kenkel, and Jennifer M. Larson (2024). “Synthetic Replacements for Human Survey Data? The Perils of Large Language Models.” Political Analysis, 32(4), 401–416.** [Publisher and open-access paper](https://doi.org/10.1017/pan.2024.5). Core comparison with Argyle and colleagues. Examine the distinction between matching averages and supporting statistical inference. Connect that distinction to the project's Tier 2 boundary.
+**Bisbee, James, Joshua D. Clinton, Cassy Dorff, Brenton Kenkel, and Jennifer M. Larson (2024). “Synthetic Replacements for Human Survey Data? The Perils of Large Language Models.” Political Analysis, 32(4), 401–416.** [Publisher and open-access paper](https://doi.org/10.1017/pan.2024.5). Suggested comparison with Argyle and colleagues. Examine the distinction between matching averages and supporting statistical inference. Connect that distinction to the project's Tier 2 boundary.
 
 **Aher, Gati V., Rosa I. Arriaga, and Adam Tauman Kalai (2023). “Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies.” ICML, PMLR 202, 337–371.** [Paper and PDF](https://proceedings.mlr.press/v202/aher23a.html). Optional validation study. Compare performance across tasks rather than treating a successful replication as a universal guarantee.
 

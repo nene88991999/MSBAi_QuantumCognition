@@ -1,8 +1,8 @@
 # Assessment Roadmap
 
-The assessment IDs retain their original names to preserve course links. Use the due week and task sequence below. Project Part 1 is M2A2, due in Week 3; Project Part 2 is M4A1 and M4A3, completed in Week 8. The individual reflection is M4A2 and follows the defense.
+The assessment IDs retain their original names to preserve course links. Use the due week and task sequence below. Project Part 1 is M2A2, due in Week 3; Project Part 2 comprises the M4A1 team submission in Week 7 and the M4A3 individual defense in Week 8. The M4A2 reflection is due Sunday of Week 8.
 
-![Eight-week assessment sequence: discussion 1 in Week 1; discussion 2 and proposal preparation in Week 2; discussion 3, practice, and M2A2 proposal in Week 3; pilot and freeze in Week 4; collection in Weeks 5 and 6; analysis and critique in Week 7; M4A1 submission, M4A3 defense, then M4A2 reflection in Week 8.](M1_8_Assessment_Roadmap.svg)
+![Eight-week assessment sequence: discussion 1 in Week 1; discussion 2 and proposal preparation in Week 2; discussion 3, practice, and M2A2 proposal in Week 3; pilot and freeze in Week 4; collection in Weeks 5 and 6; analysis, critique, and M4A1 report, deck, notebook, records, and recorded presentation in Week 7; M4A3 defense and M4A2 reflection in Week 8.](M1_8_Assessment_Roadmap.svg)
 
 | Due Week | Assessment ID | Task and Sequence | Who Submits | Course Weight |
 | --- | --- | --- | --- | --- |
@@ -12,12 +12,12 @@ The assessment IDs retain their original names to preserve course links. Use the
 | 3 | M3A2 | Audit practice before the proposal clinic | Individual | Ungraded |
 | 3 | M2A2 | Project Part 1 proposal, end of week | Team | 10% |
 | 4–7 | Peer check-ins | Four brief check-ins, 1.5% each | Individual | 6% |
-| 8 | M4A1 | Report and deck, at least 24 hours before the team presentation | Team | 20% |
-| 8 | M4A3 | Five-minute defense after the team presentation, using posted slots | Individual | 20% |
-| 8 | M4A2 | Reflection after the defense, with a 48-hour writing window | Individual | 10% |
+| 7 | M4A1 | Draft before studio; final report, deck, notebook, records, and recorded presentation Sunday | Team | 20% |
+| 8 | M4A3 | Five-minute live individual defense, using posted slots | Individual | 20% |
+| 8 | M4A2 | Reflection by Sunday of Module 8 for all students | Individual | 10% |
 | 8 | Teammate evaluation | Instructor-only submission in Canvas | Individual | 4% |
 
-The total is 100%. All exact dates, reply deadlines, and individual defense slots appear in Canvas. The teaching team schedules the reflection window with the Week 8 timetable; it will publish any necessary end-of-term submission window. The dates in Canvas govern submission.
+The total is 100%. Canvas supplies exact dates, reply deadlines, and individual defense slots. The recorded presentation is included in M4A1’s 20 points; a separate video upload adds no grade weight. Reflection and confidential teammate evaluation share the Sunday of Module 8 deadline.
 
 ## Start the Proposal in Week 2
 
@@ -34,6 +34,10 @@ Bring one page of your questions, six conditions, sample and cost plan, and one 
 
 ## Prepare for Week 8
 
-Submit the team package at least 24 hours before the assigned presentation. Each member then completes an individual defense in the posted order; a separately posted overflow slot may be necessary. Consult the [sample questions and permitted materials](M4A1_Project_Part_2.md#prepare-for-the-individual-oral-defense). Keep brief private notes during the project to prepare the [reflection](M4A2_Reflection.md).
+Submit the draft report and deck before the Module 7 Project Studio. After the critique, revise the work and submit the final report, deck, executed notebook, and records by Sunday of Module 7. Upload the ten-minute recorded team presentation separately by the same deadline. Complete the five-minute individual oral defense in Module 8, using the slot in Canvas. The reflection and confidential teammate evaluation are due by Sunday of Module 8. Consult the [sample questions and permitted materials](M4A1_Project_Part_2.md#prepare-for-the-individual-oral-defense). Keep brief private notes during the project to prepare the [reflection](M4A2_Reflection.md).
 
-For 22 students and seven or eight teams, presentations and defenses require 180 or 190 minutes. The two meetings allocate 160 assessment minutes. The teaching team will reserve a 30-minute overflow block and publish all slots by Week 4. The published timetable confirms the block; this roadmap does not book it.
+Module 8 meetings are for individual oral defenses. The two regular meetings allocate 160 minutes to five-minute defenses, enough for 32 students. At 50 students, defenses require 250 minutes, so the teaching team must schedule at least 90 additional assessment minutes in office hours, plus time for transitions. Canvas lists every individual slot, including any additional office hours.
+
+## Pilot and Plan Approval
+
+Submit the dated frozen plan in Canvas as an ungraded upload by Sunday of Module 4 and save the same version in the private team repository. Nathan Yang reviews the plans and aims to respond within 24 hours of the deadline. Early submissions are welcome. Wait for his approval before starting main collection in Module 5.

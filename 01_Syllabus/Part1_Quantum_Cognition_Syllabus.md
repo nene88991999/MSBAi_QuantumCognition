@@ -28,14 +28,14 @@ Schedule
 
 | Week | Module and Live Work | Assessment Progress |
 | --- | --- | --- |
-| 1 | Why Classical Models Break Down | Discussion 1; select and document a company decision. |
-| 2 | Contextuality and Order Effects | Discussion 2; develop the proposal and question battery. |
+| 1 | Why Classical Models Break Down | Discussion 1; individual preparation with classmate peer review. |
+| 2 | Contextuality and Order Effects | Discussion 2; agree on the team’s company and decision by the Module 2 studio; develop the proposal. |
 | 3 | Human-AI Decision Teaming | Discussion 3; individual practice; team proposal due at the end of Week 3. |
 | 4 | Audit Verdicts and Managerial Action | Pilot, repair, and freeze the collection plan; peer check-in 1. |
-| 5 | Free Will and Axiomatic Agency | Collection opens under the frozen plan; definition-and-evidence practice; peer check-in 2. |
+| 5 | Free Will and Axiomatic Agency | Collection opens after Nathan approves the frozen plan; definition-and-evidence practice; peer check-in 2. |
 | 6 | Agency over Time and Procedural Control | Collection closes; agency practice and recommendation; peer check-in 3. |
-| 7 | Analysis and Peer Critique | Analysis, draft report and deck, peer critique and revisions; peer check-in 4 uses this critique. |
-| 8 | Presentations and Individual Defense | Team presentations and individual defenses; report, deck, reflection, and confidential teammate evaluation due. |
+| 7 | Analysis and Peer Critique | Draft before the studio; final report, deck, notebook, records, and recorded presentation due Sunday; peer check-in 4. |
+| 8 | Presentations and Individual Defense | Individual oral defenses; reflection and confidential teammate evaluation due Sunday. |
 
 Team Project: A Synthetic Panel, Audited
 
@@ -43,7 +43,7 @@ The project runs in two team-based parts, with a separate individual oral defens
 
 Part 1. Team research proposal (due end of Week 3). Identify the company decision, two competing frames, and questions A, B, and F. Use public evidence to justify a plausible rival and a fair comparison. Specify the proposed sampling, coding, model settings, and decision thresholds. Pilot the implementation and freeze the collection plan in Week 4. State the action after a clear, practically small, or inconclusive result. See M2A2_Project_Part_1.
 
-Part 2. Team audit report and deck with individual oral defense (Week 8). Collect under the frozen six-condition plan in Weeks 5–6. Analyze order, QQ, and direct-versus-assessed differences with appropriate intervals. Use Week 7 peer critique to improve the report and figures. Assess rivals and the evidence needed for agency or welfare claims. Submit the report, executed notebook, records, 6–10 slides, and attribution, contribution, and revision logs. Present for ten minutes per team; each member then has a separately scored five-minute defense. See M4A1_Project_Part_2.
+Part 2. Team audit report, deck, and recorded presentation (due Sunday of Module 7), with individual oral defense (Module 8). Collect under the approved six-condition plan in Weeks 5–6. Analyze order, QQ, and direct-versus-assessed differences with appropriate intervals. Submit a draft report and deck before the Module 7 Project Studio, then revise after critique. Submit the final report, executed notebook, records, 6–10 slides, and attribution, contribution, and revision logs by Sunday of Module 7. Upload a ten-minute recorded team presentation separately by the same deadline. Each member completes a separately scored five-minute live defense in Module 8. Reflection and confidential teammate evaluation are due Sunday of Module 8. See M4A1_Project_Part_2.
 
 Assessment
 
@@ -53,7 +53,7 @@ Assessment
 | Discussion 2 | Individual | 10 | 10% |
 | Discussion 3 | Individual | 10 | 10% |
 | Project Part 1: research proposal | Team | 10 | 10% |
-| Project Part 2: audit report and deck | Team | 20 | 20% |
+| Project Part 2: report, deck, and recorded presentation | Team | 20 | 20% |
 | Project Part 2: oral defense | Individual | 20 | 20% |
 | Reflection memo | Individual | 10 | 10% |
 | Peer check-ins (four × 1.5) | Individual | 6 | 6% |
@@ -69,11 +69,11 @@ Each team submission includes an AI Attribution Log recording the tools and mode
 
 Materials, Tools, and Course Policies
 
-No textbook purchase is required. The repository provides module notes adapted from Quantum Cognition for Management (Yang, manuscript), a philosophy primer, lecture transcripts, and a reading guide with links to articles and author manuscripts. Modules 7–8 revisit these resources while students analyze and explain their evidence. Begin with the suggested introductory readings. Technical and extension readings are optional unless Canvas assigns them.
+No textbook purchase is required. The repository provides module notes adapted from Quantum Cognition for Management (Yang, manuscript), a philosophy primer, lecture transcripts, and a reading guide with links to articles and author manuscripts. Modules 7–8 revisit these resources while students analyze and explain their evidence. Read each module note as preparation. Papers in the “Begin with” column are suggested readings. No additional papers are required; technical and extension readings remain optional.
 
-Use the supplied Lumen collection notebook in VS Code with the instructor-confirmed model and settings. Complete the access and offline setup check before Week 1; the teaching team will publish the approved model ID, settings, and budget in Canvas. The Week 4 pilot freezes the research protocol, and collection runs in Weeks 5–6. Keep credentials and raw interviews in approved private locations. Use the approved private team repository and submit through Canvas with its link and commit identifier. Canvas supplies exact dates and submission links. The public repository mirrors the current Box student package.
+Use the supplied Lumen collection notebook in VS Code with the instructor-confirmed model and settings. Complete the access and offline setup checks before Week 1; the teaching team will post the approved model ID, settings, and budget in Canvas. Submit the dated frozen plan in Canvas as an ungraded upload by Sunday of Module 4 and retain it in the private team repository. Nathan aims to respond within 24 hours of the deadline; early submissions are welcome. Wait for approval before main collection in Modules 5–6. Keep credentials and raw interviews in approved private locations. Submit work through Canvas with the private repository link and exact commit. Canvas supplies exact dates. GitHub mirrors the current Box package.
 
-Regular live-session and studio attendance is recommended and is not graded separately. Discussions contribute 30%; the team project 30% (proposal 10%, report and deck 20%); the individual project 30% (oral defense 20%, reflection 10%); and peer engagement 10% (four check-ins totaling 6%, confidential teammate evaluation 4%). The total is 100%. Practice is ungraded. Peer engagement is assessed individually through brief check-ins in Weeks 4–7 and an instructor-only teammate evaluation in Week 8. See M1_8_Peer_Engagement. Team work contributes 30% and individually assessed work 70%. Established assessment IDs and filenames retain their links; use the due weeks stated here.
+Regular live-session and studio attendance is recommended and is not graded separately. Discussions contribute 30%; the team project 30% (proposal 10%, report, deck, and recorded presentation 20%); the individual project 30% (oral defense 20%, reflection 10%); and peer engagement 10% (four check-ins totaling 6%, confidential teammate evaluation 4%). The total is 100%. Practice is ungraded. Peer engagement is assessed individually through brief check-ins in Weeks 4–7 and an instructor-only teammate evaluation in Week 8. See M1_8_Peer_Engagement. Team work contributes 30% and individually assessed work 70%. Established assessment IDs and filenames retain their links; use the due weeks stated here.
 
 ## Workload Planning
 

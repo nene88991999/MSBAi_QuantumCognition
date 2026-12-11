@@ -7,10 +7,12 @@
 # 
 # The default **dry run is entirely offline** and uses constructed responses. Change the mode explicitly for an authenticated preflight, a two-persona pilot, or the main run. Keep these outputs separate. A live run uses Lumen coins under your own account.
 # 
-# Open the whole `06_Python` folder in VS Code. Keep this notebook, `lumen_collector.py`, and the configuration together. Select a Python kernel; install `ipykernel` if needed. No external API client library is required.
-
+# Open the whole `06_Python` folder in VS Code. Keep this notebook, `lumen_collector.py`, and the configuration together. Use Python 3.12, the tested version. Install the VS Code Python and Jupyter extensions. Select the Python 3.12 interpreter and the same notebook kernel; install `ipykernel` and NumPy in that environment. No external API client library is required.
 # 
-# Before running cells or creating an API key, merge `lumen_team_gitignore.example` into `.gitignore` at your working repository root. Confirm that `.env`, key files, `collection_runs/`, and `audit_outputs/` are excluded. Inspect staged files before each commit; ignore rules do not remove files already tracked. The ready-made offline sample in `examples/one_persona_dry_run` demonstrates the output paths without a key.
+# When the private team repository is created, and before the first student commit, merge `lumen_team_gitignore.example` into `.gitignore` at your working repository root. Confirm that `.env`, key files, `collection_runs/`, and `audit_outputs/` are excluded. Inspect staged files before each commit; ignore rules do not remove files already tracked. The ready-made offline sample in `examples/one_persona_dry_run` demonstrates the output paths without a key.
+# 
+# 
+# Run all cells with `MODE = "dry_run"`. No API key is needed. Success means `complete: True` in the summary, a successful export check, and outputs under `06_Python/collection_runs/`. Python may display the key as `'complete': True`. A rerun may reuse a completed folder. Keep the whole folder intact. Send setup problems to msbai-support@illinois.edu.
 
 # %%
 from pathlib import Path
@@ -40,6 +42,8 @@ print(plan_summary(CONFIG))
 # The candidate model and settings require teaching-team confirmation. Set `MODEL_AND_SETTINGS_APPROVED` to `True` only when that confirmation has been provided. A preflight can inspect access and prices before that confirmation. It does not send a model-generation request.
 # 
 # Use a new run name for a genuinely new, documented batch. To resume an interrupted batch, keep the same name and configuration. Never rerun a valid answer to obtain a preferred result.
+# 
+# Main collection also requires Nathan’s approval of the team’s frozen plan. Submit the plan by Sunday of Module 4 and wait for approval before starting the main run in Module 5.
 
 # %%
 MODE = "dry_run"  # dry_run, preflight, pilot, or main
@@ -124,4 +128,3 @@ if summary is not None:
 # Use the approved private team repository for records and graded work. Record who collected, checked, analyzed, and reviewed the data. Commit the frozen plan before collection and identify the final submission by commit ID. Review notebook outputs before sharing and never commit a credential. See `lumen_team_gitignore.example` for local exclusions; it does not remove already tracked files.
 # 
 # **Team record:** [Collector, reviewer, frozen-plan commit, collection dates, deviations, and the reason for each decision.]
-

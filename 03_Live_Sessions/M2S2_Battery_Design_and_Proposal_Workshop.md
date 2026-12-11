@@ -101,7 +101,7 @@ Submit the proposal at the end of Week 3.
 
 Resolve pilot issues and freeze the plan in Week 4.
 
-One team submission identifies every member and includes AI Attribution and contribution records. Exact dates are posted in Canvas. Full collection begins in Week 5 after the Week 4 freeze. This eight-week schedule supersedes the earlier four-week calendar; grading is governed by the confirmed assessment policy.
+One team submission identifies every member and includes AI Attribution and contribution records. Exact dates are posted in Canvas. Main collection begins in Module 5 after Nathan approves the frozen plan submitted Sunday of Module 4. This eight-week schedule supersedes the earlier four-week calendar; grading is governed by the confirmed assessment policy.
 
 ## Assessment Workshop Guidance
 

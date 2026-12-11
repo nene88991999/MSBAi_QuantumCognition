@@ -22,7 +22,7 @@ After the proposal, Week 4 pilot, and Week 7 critique, save a few private senten
 
 Enter the memo in Canvas. Aim for 800 words; 720–880 words is a reasonable working range. Cite the relevant part of the team project and any external source you use. Each student submits an independently written memo, including when team members discuss the same finding. References and a brief AI disclosure may sit outside the word count. Write a connected argument rather than a diary of tasks completed.
 
-Submit after your oral defense, using the Canvas deadline. The teaching schedule provides a 48-hour reflection window after the defense so you can use its feedback and spread the final workload. The teaching team posts the exact dates with the Week 8 slots. The sequence is M4A1 team submission, M4A3 defense, then M4A2 reflection; the IDs remain unchanged.
+Submit by Sunday of Module 8, using the exact Canvas deadline shared by all students. Prepare notes during the course and incorporate your oral-defense feedback before submitting. This deadline replaces the earlier 48-hour window after each defense. The team package and recorded presentation are due Sunday of Module 7; individual defenses take place in Module 8.
 
 ## Reflection Rubric
 

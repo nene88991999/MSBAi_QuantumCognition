@@ -71,3 +71,7 @@ Full credit: accurate, complete, and supported. About three quarters: sound reas
 AI Assessment Scale level 3. AI may assist with drafting, coding, and checking. Record tools and model versions, prompts, outputs used, and your revisions in the AI Attribution Log. Verify company facts against the public sources. Keep each member’s initial framing and identify who used and verified each substantive AI contribution in the shared record.
 
 Learning objectives: M1LO5, M2LO4, and M2LO5. A credible design can earn full credit regardless of whether it predicts a quantum-compatible pattern.
+
+## Pilot and Plan Approval
+
+Submit the dated frozen plan in Canvas as an ungraded upload by Sunday of Module 4 and save the same version in the private team repository. Nathan Yang reviews the plans and aims to respond within 24 hours of the deadline. Early submissions are welcome. Wait for his approval before starting main collection in Module 5.

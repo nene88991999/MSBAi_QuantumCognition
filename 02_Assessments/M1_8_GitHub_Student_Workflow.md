@@ -29,7 +29,7 @@ If Git reports a conflict, preserve your work and review the competing changes w
 | Week 4 freeze | Exact collection plan, prompts, settings, pilot repairs, thresholds, and a commit ID | Reconstruct the question histories and confirm what each condition measures. |
 | Weeks 5–6 collection | Frozen-plan reference, complete call records, and dated deviations | Check coverage, exclusions, retries, and consistency with the plan. |
 | Week 7 studio | Analysis, figures, draft claims, peer feedback, and revisions | Reproduce the tables from the preserved data and check the interpretation. |
-| Week 8 submission | Final files, executed analysis, contribution and attribution logs, and a commit ID | Every member checks the evidence and prepares to explain it in the individual defense. |
+| Week 7 final team submission | Final report, deck, recorded presentation, executed analysis, records, contribution and attribution logs, and a commit ID | Every member checks the evidence and prepares to explain it in the individual defense. |
 
 An **issue** records a task or question and its discussion. A **pull request** presents a proposed change for review before it joins the shared version. Use an issue or the existing contribution log to name the task owner and reviewer. Use a pull request or a documented review for consequential changes to questions, coding, analysis, or interpretation.
 
@@ -63,4 +63,4 @@ Use issues, reviews, and contribution records to explain substantive work, inclu
 
 ## Check the Submission Before the Presentation
 
-Use the [collection guide’s repository check](M1_4_Project_Templates_and_Collection_Guide.md#repository-submission-check). Keep the completed run folder intact, rerun the analysis from saved inputs, and submit the private repository URL plus the exact commit at least 24 hours before your team’s Week 8 presentation. Preserve any later correction as a new dated revision so the submitted version remains identifiable.
+Use the [collection guide’s repository check](M1_4_Project_Templates_and_Collection_Guide.md#repository-submission-check). Keep the completed run folder intact, rerun the analysis from saved inputs, and submit the private repository URL plus the exact commit by Sunday of Module 7, along with the final team package and separate recorded-presentation upload. Preserve any later correction as a new dated revision so the submitted version remains identifiable.

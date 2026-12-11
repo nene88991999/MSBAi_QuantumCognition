@@ -18,7 +18,7 @@ Watch the videos before the meeting. Bring the repaired pilot, exact prompts, si
 
 Can the team run the same plan independently?
 
-The freeze makes the planned procedure concrete before main outcomes are observed. Canvas provides the submission date and any instructor sign-off process. Do not invent a required new approval that is absent from the course instructions.
+Submit the dated frozen plan in Canvas as an ungraded upload by Sunday of Module 4 and save the same version in the private team repository. Nathan Yang reviews the plans and aims to respond within 24 hours of the deadline. Early submissions are welcome. Wait for his approval before starting main collection in Module 5.
 
 ## 10–25 Minutes · The Frozen Record
 
@@ -66,15 +66,15 @@ Set responsibilities without isolating knowledge in one member.
 
 Each student remains responsible for understanding the audit for the individual defense. The deviation log records date, reason, affected records, and consequences. A necessary repair after the freeze remains visible and may narrow the claim.
 
-## 80–90 Minutes · Freeze the Plan and Open Collection Next Week
+## 80–90 Minutes · Submit the Plan for Approval
 
-Save the dated collection-ready version.
+Upload the frozen plan by Sunday of Module 4.
 
-Collect in Weeks 5–6 under that version.
+Wait for Nathan’s approval before main collection.
 
 Keep new agency examples separate from the frozen study.
 
-Week 5 opens the collection window. Week 6 closes it. Week 7 supports analysis and peer critique; Week 8 holds presentations and individual defenses. The new philosophy material can improve interpretation without adding unplanned experimental arms.
+Main collection opens in Module 5 after Nathan approves the frozen plan and closes in Module 6. Module 7 covers critique and final team submissions, including the recording. Module 8 holds individual defenses, reflection, and teammate evaluation. The new philosophy material can improve interpretation without adding unplanned experimental arms.
 
 
 ## Assessment Reminder
@@ -83,6 +83,6 @@ Use the existing workshop output for this week’s brief peer check-in. After th
 
 ## Assessment Workshop Guidance
 
-Verify the Week 4 two-persona, 30-call technical pilot and preserve the dated freeze. Confirm that all teammates can locate the saved inputs and logs. Review the roadmap: main collection closes in Week 6. The teaching team publishes Week 8 team and individual slots, the 30-minute overflow reserve, the pre-presentation upload deadlines, and the 48-hour reflection windows by the end of this week.
+Verify the two-persona, 30-call technical pilot and preserve the dated freeze in the private repository. Submit the ungraded frozen-plan upload by Sunday of Module 4. Nathan aims to respond within 24 hours of the deadline; early submissions are welcome. All teammates should be able to locate the inputs and logs. Module 8 meetings are for individual oral defenses. The two regular meetings allocate 160 minutes to five-minute defenses, enough for 32 students. At 50 students, defenses require 250 minutes, so the teaching team must schedule at least 90 additional assessment minutes in office hours, plus time for transitions. Canvas lists every individual slot, including any additional office hours.
 
 See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

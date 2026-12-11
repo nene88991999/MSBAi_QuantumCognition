@@ -14,7 +14,7 @@ Keep the public course code as the documented starting version. Record its commi
 
 ## Milestones
 
-Proposal: Week 3. Pilot and freeze: Week 4. Collection: Weeks 5–6. Analysis and peer critique: Week 7. Team submission, individual defense, reflection, and confidential evaluation: Week 8. Check-ins occur in Weeks 4–7. Use Canvas for exact dates.
+Proposal: Week 3. Pilot and freeze: Week 4. Collection: Weeks 5–6. Draft before the Week 7 studio; final team report, deck, notebook, records, and recorded presentation: Sunday of Week 7. Individual defense: Week 8. Reflection and confidential evaluation: Sunday of Week 8. Check-ins occur in Weeks 4–7. Use Canvas for exact dates.
 
 The course rubric grades evidence and reasoning. Commit totals do not determine grades. Keep teammate evaluations and grades out of every repository and submit them only through the instructor-only Canvas assignment. Never commit API keys.
 

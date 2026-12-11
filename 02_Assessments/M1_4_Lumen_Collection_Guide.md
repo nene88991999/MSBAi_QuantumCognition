@@ -1,6 +1,6 @@
 # Collecting a Synthetic Panel with Lumen
 
-BADM 590 | Team Project Collection | December 7 2026
+BADM 590 | Team Project Collection | December 2026
 
 Your team will examine whether the order of questions changes an AI model's answers. Use the Lumen collection notebook to send the questions, preserve the responses, and prepare the input for the Project Audit Starter. Lumen is the campus model gateway; an API is the interface through which your Python code sends a request and receives a response.
 
@@ -8,11 +8,12 @@ The notebook makes the interview procedure explicit. You can inspect the exact m
 
 ## Set Up Your Workspace
 
-1. Open the course’s 06_Python folder in VS Code, keeping its helper, configuration, and notebooks together. Before creating a key or outputs, merge lumen_team_gitignore.example into .gitignore at the repository root. Check that .env, key files, collection_runs, and audit_outputs are excluded. Review staged files; ignore rules do not remove already tracked content.
-2. Select your Python interpreter and the Jupyter notebook kernel. If needed, install the VS Code Python and Jupyter extensions and run `python -m pip install ipykernel numpy`. The collector itself uses Python's standard library.
-3. Open `notebooks/M1_4_Lumen_Collection.ipynb`. Run it with `MODE = "dry_run"`. This produces constructed practice responses locally and requires no account or key. A completed dry run is a software check.
-4. Sign in to [Lumen](https://lumen.ncsa.illinois.edu/) using your university account. Check model access and your coin balance. In Profile, create your own API key. A key is a secret credential that lets code use your account.
-5. For the later live steps, enter the key only in the notebook's hidden input prompt. It remains in the running kernel. Restart the kernel when finished. Each teammate uses their own key; nominate one collector for the shared run to avoid duplicate collection.
+1. Install Python 3.12, the version tested with these materials, and VS Code. Install the VS Code Python and Jupyter extensions. Download the entire 06_Python folder from Box or the course GitHub repository, keeping all subfolders intact. Open 06_Python in VS Code. A ZIP must be extracted before use. A private team repository is not needed for this setup check.
+2. Select the Python 3.12 interpreter in VS Code. In its terminal, run `python -m pip install ipykernel numpy`. Open `notebooks/M1_4_Lumen_Collection.ipynb` and use Select Kernel to choose the same Python 3.12 environment. The collector uses Python’s standard library.
+3. Run all cells with `MODE = "dry_run"`. No API key or Lumen account is needed. Success means the summary reports `complete: True` (Python may display `'complete': True`), the export check succeeds, and the outputs are saved under `06_Python/collection_runs/`. A successful rerun can reuse an existing completed folder. These constructed responses are a software check, not main project data.
+4. Separately, sign in to [Lumen](https://lumen.ncsa.illinois.edu/) with your university account and confirm access. Before Week 1, send setup or access problems to msbai-support@illinois.edu. For later live collection, create your own API key in Profile and check the approved model and coin allowance in Canvas.
+5. Enter the key only in the notebook’s hidden input prompt for live steps. Restart the kernel when finished. Each teammate uses their own key; nominate one collector for the shared run to avoid duplicate collection.
+6. When the private team repository is set up, merge lumen_team_gitignore.example into .gitignore at its root before the first student commit. Check that .env, key files, collection_runs, and audit_outputs are excluded; inspect staged files. Ignore rules do not remove already tracked files. Preserve required records in the approved private submission location.
 
 Keep the key out of code, notebook cells, screenshots, logs, and GitHub. Use fictional personas and approved public background facts. If a credential is exposed, revoke it in Lumen before creating a replacement.
 
@@ -20,7 +21,7 @@ Before collecting, open 06_Python/examples/one_persona_dry_run/README.md for a r
 
 ## Follow the Course Schedule
 
-Before Week 1, complete the offline setup check, confirm that you can sign in, and report any access problem to the teaching team. The team will post the approved model ID, settings, and coin allowance in Canvas after checking student access and a technical pilot. Do not treat the candidate configuration or example cost as an approved entitlement. Prepare the proposal in Week 3, pilot and freeze the research plan in Week 4, collect in Weeks 5–6, and analyze in Week 7.
+Before Week 1, complete the offline setup check, confirm that you can sign in, and report setup or access problems to msbai-support@illinois.edu. The team will post the approved model ID, settings, and coin allowance in Canvas after checking student access and a technical pilot. Do not treat the candidate configuration or example cost as an approved entitlement. Prepare the proposal in Week 3, pilot and freeze the research plan in Week 4, collect in Weeks 5–6, and analyze in Week 7.
 
 <!-- pagebreak -->
 
@@ -83,9 +84,13 @@ Use the model's current input and output prices with the pilot token counts to e
 
 The example spending stop level is 0.25 coins, a configurable ceiling for review rather than a cost forecast. The collector checks recorded usage before each generation call. Accounting delays or a final request can take spending above the stop level; it is not a provider-enforced spending cap. The fixed attempt cap also limits the run. Check your own account allocation and refill rules before starting.
 
+## Plan Review
+
+Submit the dated frozen plan in Canvas as an ungraded upload by Sunday of Module 4 and save the same version in the private team repository. Nathan Yang reviews the plans and aims to respond within 24 hours of the deadline. Early submissions are welcome. Wait for his approval before starting main collection in Module 5.
+
 ## Start and Resume the Main Run
 
-Replace the example design, set `example_only` to `false`, and record the instructor's approved settings in the notebook. Use `MODE = "main"` and a new run name. Keep the frozen configuration, collector, and output folder together. The first valid YES or NO is retained. Capitalization and surrounding whitespace are normalized; additional words or punctuation are invalid.
+Replace the example design, set `example_only` to `false`, and record the instructor's approved settings in the notebook. Wait for Nathan’s approval of the frozen plan before starting main collection in Module 5. Use `MODE = "main"` and a new run name. Keep the frozen configuration, collector, and output folder together. The first valid YES or NO is retained. Capitalization and surrounding whitespace are normalized; additional words or punctuation are invalid.
 
 The fixed retry rule repeats the identical request after a format error, transient network error, or eligible rate-limit error. It preserves every attempt and never coaches the model or replaces a valid answer. Report format failures because accepting only valid responses can affect the observed response distribution.
 

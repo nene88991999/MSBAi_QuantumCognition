@@ -187,10 +187,14 @@ The input file is a JSON list of interview records. Use the following fields for
 
 Keep the completed main-run folder intact so each raw_file path resolves from interviews.json. Rerun the analysis from saved records; submission does not require new API calls. In the approved private repository, include the frozen Project Part 1 plan, executed notebook and outputs, report/deck, and attribution, contribution, and revision logs. The README names the evidence tier, input path, software, and run steps. Verify that the instructor has access and submit the repository URL plus exact commit identifier in Canvas.
 
-Before committing, inspect the staged changes for keys, personal data, unintended raw outputs, and named teammate evaluations. The collection guide’s setup begins with .gitignore, but an ignore rule does not remove a file already tracked. Use the GitHub Student Workflow for the commit and review steps. The one-persona sample in 06_Python/examples/one_persona_dry_run shows the output layout using offline constructed responses only; it cannot be submitted as model evidence.
+Before committing, inspect the staged changes for keys, personal data, unintended raw outputs, and named teammate evaluations. Set up .gitignore with the private team repository before the first student commit. An ignore rule does not remove a file already tracked. Use the GitHub Student Workflow for the commit and review steps. The one-persona sample in 06_Python/examples/one_persona_dry_run shows the output layout using offline constructed responses only; it cannot be submitted as model evidence.
 
 ## Suggested Repository Contents
 
 Keep the team’s frozen proposal and questions, persona grid, model-data JSON, raw interview records, executed notebook, result tables, report, slides, attribution log, contribution record, and revision log in clearly named folders in the approved private submission repository. Add a README that identifies the evidence tier, software, input file, and steps for rerunning the analysis. Use a commit identifier to identify the submitted version.
 
 The analysis uses Python and NumPy and makes no API calls. Collect with the Lumen Collection notebook, then keep the completed main run folder together. Set DATA_FILE in the Project Audit Starter to interviews.json and complete its metadata and frozen thresholds. Dry-run and pilot records are labelled and cannot serve as main project data. Use the Lumen Collection Guide for setup and troubleshooting.
+
+## Pilot and Plan Approval
+
+Submit the dated frozen plan in Canvas as an ungraded upload by Sunday of Module 4 and save the same version in the private team repository. Nathan Yang reviews the plans and aims to respond within 24 hours of the deadline. Early submissions are welcome. Wait for his approval before starting main collection in Module 5.

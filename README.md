@@ -4,7 +4,7 @@
 
 The course examines how questions shape judgments, how models explain those patterns, and how reasons and control affect the interpretation of a choice. No physics or philosophy background is assumed.
 
-Watch the recorded videos before each live meeting. Live sessions use cases and workshops to advance assessments. The [eight-week teaching schedule](01_Syllabus/Eight_Week_Teaching_Schedule.md) moves the proposal to Week 3, freezes collection in Week 4, and places collection in Weeks 5–6, studio work in Week 7, and final presentations and defenses in Week 8.
+Watch the recorded videos before each live meeting. Live sessions use cases and workshops to advance assessments. The [eight-week teaching schedule](01_Syllabus/Eight_Week_Teaching_Schedule.md) moves the proposal to Week 3, freezes collection in Week 4, and places collection in Weeks 5–6, studio critique and final team submissions, including the recorded presentation, in Week 7, and individual defenses, reflection, and teammate evaluation in Week 8.
 
 | Weeks | Materials |
 | --- | --- |
@@ -22,7 +22,7 @@ Watch the recorded videos before each live meeting. Live sessions use cases and 
 - [Assessment briefs](02_Assessments/README.md), [Lumen collection handout](02_Assessments/M1_4_Lumen_Collection_Guide.md), and [teaching schedule](01_Syllabus/Eight_Week_Teaching_Schedule.md).
 - [Reading guide](05_Readings/README.md), [Python notebooks](06_Python/README.md), and [interactive book companion](docs/README.md).
 
-The [syllabus](01_Syllabus/Part1_Quantum_Cognition_Syllabus.md) and [course outline](01_Syllabus/Course_Outline.md) cover all eight modules and 4 credits. Discussions contribute 30%; the team project 30% (proposal 10%, report and deck 20%); the individual project 30% (oral defense 20%, reflection 10%); and peer engagement 10% (four check-ins totaling 6%, confidential teammate evaluation 4%). The total is 100%. Practice is ungraded. See [peer engagement](02_Assessments/M1_8_Peer_Engagement.md) for the short check-ins and confidential evaluation. Canvas supplies dates and submission links. Box is the course team’s production source; this repository mirrors its current student package.
+The [syllabus](01_Syllabus/Part1_Quantum_Cognition_Syllabus.md) and [course outline](01_Syllabus/Course_Outline.md) cover all eight modules and 4 credits. Discussions contribute 30%; the team project 30% (proposal 10%, report, deck, and recorded presentation 20%); the individual project 30% (oral defense 20%, reflection 10%); and peer engagement 10% (four check-ins totaling 6%, confidential teammate evaluation 4%). The total is 100%. Practice is ungraded. See [peer engagement](02_Assessments/M1_8_Peer_Engagement.md) for the short check-ins and confidential evaluation. Canvas supplies dates and submission links. Box is the course team’s production source; this repository mirrors its current student package.
 
 This is the current student-materials working package. Its established Box location remains **Student Materials/Modules 1-4**, now containing the extension, and its Dropbox counterpart is **MSBAi Quantum Cognition/Student_Materials**. The package ZIP is a matching downloadable copy. The repository contains student-facing files; instructor grading guides stay in the private development folders.
 

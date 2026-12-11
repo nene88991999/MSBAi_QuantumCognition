@@ -13,7 +13,7 @@
 # ## Team Project and Individual Oral Defense
 # Work in your assigned team and submit one executed notebook with the team report and deck. Record each member’s contribution and who checked the work. Every member should understand the full audit and prepare to explain its design, calculations, uncertainty, and recommendation in an individual oral defense.
 # 
-# The team report and deck carry 20% of the full eight-module course. The individual oral defense carries 20%. Both are completed in Week 8. Keep the team’s records in the approved private submission location.
+# The team report, deck, and recorded presentation together carry 20% of the full course and are due Sunday of Module 7. The individual oral defense carries 20% and takes place in Module 8. Keep the team’s records in the approved private submission location.
 
 # %% [markdown]
 # ## Load the Analysis Functions
@@ -271,7 +271,6 @@ def export_results(folder,result,metadata):
             w.writerow([k,r['estimate'],*bounds,r['level'],r['valid_draws'],r['draws']])
     print('Saved result files to',folder)
 
-
 # %% [markdown]
 # ## Set the Analysis Mode and Prespecified Rules
 # 
@@ -318,7 +317,6 @@ elif MODE == 'model_data':
 else:
     raise ValueError('MODE must be demonstration or model_data.')
 
-
 # %% [markdown]
 # ## Inspect the Records and Counts
 # 
@@ -331,7 +329,6 @@ notes = quality_notes(data)
 print('\nData quality notes:')
 for note in notes or ['No listed warning. Inspect the raw records and collection log as well.']:
     print('-',note)
-
 
 # %% [markdown]
 # ## Calculate the Audit
@@ -351,7 +348,6 @@ metadata = {
     'model_metadata':MODEL_METADATA if evidence_tier==2 else None,'quality_notes':notes
 }
 export_results(output_folder,results,metadata)
-
 
 # %% [markdown]
 # ## Interpret the Joint Pattern

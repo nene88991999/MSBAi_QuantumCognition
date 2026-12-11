@@ -6,7 +6,7 @@ Good collaboration makes a decision easier to examine. Explain one issue you enc
 
 ## Four Brief Check-ins: 6 Points
 
-Complete one check-in in each of Weeks 4, 5, 6, and 7. Each is worth 1.5 points. Post 100–150 words after the first live meeting, then reply to one classmate in about 50–75 words before the second meeting. Close the exchange with one or two sentences explaining what you revised or why you retained your original view. Canvas supplies exact deadlines; contact the instructor about an approved alternative if needed.
+Complete one check-in in each of Weeks 4, 5, 6, and 7. Each is worth 1.5 points: the Thursday initial post earns 1 point and the Sunday peer response earns 0.5 points. Post 100–150 words and reply to one classmate in about 50–75 words. Close the Exchange is ungraded: after receiving a reply, add one or two sentences explaining what you revised or retained. It may occur after Sunday. Canvas supplies exact deadlines; contact the instructor about an approved alternative if needed.
 
 | Week and ID | Prompt | Existing Work to Use |
 | --- | --- | --- |
@@ -19,9 +19,8 @@ Respond to the classmate’s reasoning with a specific question, check, countere
 
 | Criterion per Check-in | Points | Full-Credit Evidence |
 | --- | --- | --- |
-| Specific reflection | 0.75 | Explains a concrete example and connects it accurately to the week’s concept. |
+| Specific reflection | 1.00 | Explains a concrete example and connects it accurately to the week’s concept. |
 | Constructive response | 0.50 | Engages a classmate’s actual argument and suggests a useful next step or check. |
-| Follow-through | 0.25 | States what changed or gives a reason for retaining the original position. |
 
 For each criterion, award full points for clear and supported work, half for a relevant but incomplete attempt, and zero for missing or unrelated work. The four check-ins total 6 points. Discussion assignments in Weeks 1–3 retain their separate rubrics and 10% weights.
 

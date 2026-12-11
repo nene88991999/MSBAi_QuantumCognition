@@ -2,7 +2,7 @@
 
 M7S2 · 90 minutes
 
-Watch the videos before the meeting. Bring a draft audit report, draft 6–10 slide presentation, reproducible figures, AI Attribution and contribution records, and the revision log.
+Watch the videos before the meeting. Submit a draft report and deck before the Wednesday Module 7 Project Studio. Bring the draft, executed notebook, evidence table, and revision log. Use the critique to prepare the final team submission and ten-minute recording due Sunday of Module 7.
 
 **Work to take away:** Peer feedback, a revised report and presentation plan, and individual preparation notes for the oral defense.
 
@@ -68,11 +68,11 @@ Teams prioritize substantive repairs before appearance. Each student keeps priva
 
 ## 80–90 Minutes · Prepare the Final Week
 
-Confirm the team presentation and each defense slot.
+Revise the deck and record the team presentation.
 
-Submit report, deck, logs, and individual reflection in Week 8.
+Submit the final team package and recording Sunday of Module 7.
 
-Use Canvas for exact dates and confirmed assessment rules.
+Complete your defense and reflection in Module 8.
 
 No new grade percentages are introduced by this deck. Check file accessibility and that links work without private credentials. The reflection follows the existing brief, including its stated length, unless the instructor posts a revision.
 
@@ -83,6 +83,6 @@ The existing report/deck critique and revision log supply the Week 7 peer check-
 
 ## Assessment Workshop Guidance
 
-Use the M4A1 sample defense questions in the existing individual preparation activity. Students may consult their submitted report, deck, notebook, saved results, frozen plan, and brief notes, while answering independently without live AI or teammate prompting. Rehearse locating evidence in all three rubric areas. Upload the team package at least 24 hours before the assigned presentation.
+Use the M4A1 sample defense questions in the existing individual preparation activity. Students may consult their submitted report, deck, notebook, saved results, frozen plan, and brief notes, while answering independently without live AI or teammate prompting. Rehearse locating evidence in all three rubric areas. Submit the final team package and separate ten-minute recorded presentation by Sunday of Module 7. The recording remains inside the 20-point team assessment; the individual defense remains 20 points.
 
 See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.

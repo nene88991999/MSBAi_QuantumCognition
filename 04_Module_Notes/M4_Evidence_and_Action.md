@@ -36,8 +36,16 @@ An audit of model responses supports conclusions about those model responses. Hu
 
 ## The Client Presentation
 
-The ten-minute project presentation has 6–10 slides. Introduce the decision and the measured comparison, explain the design, show the three-statistic pattern with uncertainty, evaluate the strongest alternative, and recommend an action. Select the evidence that affects the decision. Keep complete counts, code, and collection records available for questions.
+The recorded ten-minute project presentation has 6–10 slides. Submit it separately with the final team package by Sunday of Module 7. The presentation remains within the existing 20-point team assessment. Each student completes a separate five-minute live defense in Module 8, worth 20 points. Introduce the decision and the measured comparison, explain the design, show the three-statistic pattern with uncertainty, evaluate the strongest alternative, and recommend an action. Select the evidence that affects the decision. Keep complete counts, code, and collection records available for questions.
 
 Practice answering three questions without AI assistance: What result would change your recommendation? Which assumption carries the broadest claim? What did you revise after examining the evidence? The oral defense is an opportunity to show ownership of the analysis. Follow the [Part 2 instructions](../02_Assessments/M4A1_Project_Part_2.md) and the [reflection instructions](../02_Assessments/M4A2_Reflection.md) for the separate submission requirements.
 
 **Book connections:** “Real Versus Decorative Quantum,” “What It Is and Is Not,” and the worked-audit appendix. The course focuses on the claims needed for the eight-week managerial audit. [Reading guide](../05_Readings/README.md).
+
+## Pilot and Plan Approval
+
+Submit the dated frozen plan in Canvas as an ungraded upload by Sunday of Module 4 and save the same version in the private team repository. Nathan Yang reviews the plans and aims to respond within 24 hours of the deadline. Early submissions are welcome. Wait for his approval before starting main collection in Module 5.
+
+## Final Assessment Schedule
+
+Submit the draft report and deck before the Module 7 Project Studio. After the critique, revise the work and submit the final report, deck, executed notebook, and records by Sunday of Module 7. Upload the ten-minute recorded team presentation separately by the same deadline. Complete the five-minute individual oral defense in Module 8, using the slot in Canvas. The reflection and confidential teammate evaluation are due by Sunday of Module 8.

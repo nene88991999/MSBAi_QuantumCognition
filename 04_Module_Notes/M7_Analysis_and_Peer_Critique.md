@@ -20,10 +20,14 @@ Agency and welfare claims require the corresponding evidence. A synthetic panel 
 
 ## Use Peer Critique
 
-Give another team a coherent report and deck draft. Ask the reader to identify the company decision, main comparison, strongest evidence, rival explanation, and proposed action without an oral explanation from the authors. A specific question about one unsupported step is more useful than a general request for more detail.
+Submit a coherent draft report and deck before the Wednesday Module 7 Project Studio, then give it to another team for critique. Ask the reader to identify the company decision, main comparison, strongest evidence, rival explanation, and proposed action without an oral explanation from the authors. A specific question about one unsupported step is more useful than a general request for more detail.
 
 Record the original statement, the feedback, the revision, and its reason. Preserve the original prediction and distinguish a planned test from an exploratory check. Prioritize corrections that affect validity before polishing appearance. Each member should be able to explain the full audit and cross-check another member’s work.
 
 ## Work to Take Away
 
 The two [Week 7 sessions](../03_Live_Sessions/README.md) produce reproducible results, readable figures, a revised report and deck, and a revision log. These prepare the 20% team report/deck and 20% individual defense. The Week 7 check-in is worth 1.5% and uses this existing critique and follow-through; see the [peer-engagement brief](../02_Assessments/M1_8_Peer_Engagement.md). Use the [M4A1 brief](../02_Assessments/M4A1_Project_Part_2.md) for the complete requirements. Read the short Module 7 conclusion after the studio work.
+
+## Submit by Sunday of Module 7
+
+After the studio, revise the report and deck and record the ten-minute team presentation. Submit the final report, deck, executed notebook, and records by Sunday of Module 7, with a separate video upload by the same deadline. The recorded presentation is assessed within the existing 20-point team Report and Deck rubric, under Recommendation and Deck (3 of 20 points). Its separate upload adds no points or weight. The individual oral defense remains 20 points. The team project totals 30%: proposal 10% and report, deck, and recorded presentation 20%. Individual defenses occur in Module 8; reflection and confidential teammate evaluation are due Sunday of Module 8.

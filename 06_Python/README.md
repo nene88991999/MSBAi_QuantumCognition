@@ -70,3 +70,9 @@ Complete `M3A2_Audit_Practice.ipynb` individually. Use `M1_4_Project_Audit_Start
 The [one-persona offline example](examples/one_persona_dry_run/README.md) contains all six conditions and their raw paths. Inspect it or run its short validation before creating credentials. Its constructed answers are Tier 1 and cannot serve as a main project submission.
 
 Start M3A2 practice in Week 2 if useful for the proposal, and complete it before the Week 3 clinic. The [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) links the early readings and submission sequence. The [collection guide](../02_Assessments/M1_4_Project_Templates_and_Collection_Guide.md#persona-cluster-bootstrap-a-short-reference) explains why the project bootstrap keeps all six records for each persona together.
+
+## Before-Module-1 Setup Check
+
+Use Python 3.12, the tested version, with VS Code and its Python and Jupyter extensions. Download and extract the whole 06_Python folder with all subfolders intact. Select the Python 3.12 interpreter and the same notebook kernel, and install ipykernel and NumPy in that environment. Follow the [Lumen setup guide](../02_Assessments/M1_4_Lumen_Collection_Guide.md#set-up-your-workspace).
+
+Run the collection notebook with MODE = "dry_run"; no API key is needed. Confirm complete: True, a successful export check, and saved outputs under 06_Python/collection_runs/. An existing completed run may be reused. Send setup problems to msbai-support@illinois.edu. Configure .gitignore when the private team repository is created and before the first student commit. Wait for Nathan’s approval of the frozen plan before main collection.

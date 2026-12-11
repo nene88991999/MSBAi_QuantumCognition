@@ -18,7 +18,7 @@ Watch the videos before the meeting. Watch Module 4. Bring the submitted team pr
 
 Which failure would stop full collection?
 
-Distinguish the pilot’s implementation purpose from estimating a final substantive effect. Use supplied practice data if API access is unavailable. Collection begins in Week 5 after the freeze.
+Distinguish the pilot’s implementation purpose from estimating a final substantive effect. Use supplied practice data if API access is unavailable. Main collection begins in Module 5 after Nathan approves the frozen plan.
 
 ## 10–25 Minutes · Two Pilot Problems Can Look Similar
 

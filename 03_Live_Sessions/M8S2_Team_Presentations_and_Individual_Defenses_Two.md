@@ -1,61 +1,56 @@
-# Team Presentations and Individual Defenses Two
+# Individual Oral Defenses Two
 
 M8S2 · 90 minutes
 
-Watch the videos before the meeting. Bring the final team deck and reviewed report. Each student prepares to explain the whole audit independently. Check the separately posted presentation and defense slots.
+Watch the videos before the meeting. Open the team report, deck, executed notebook, records, and recording submitted by Sunday of Module 7. Prepare to explain the whole audit independently. Check your individual defense slot in Canvas.
 
-**Work to take away:** Completed scheduled team presentations and individual defenses, feedback for the final report, and individual reflection notes.
+Work to take away: A completed individual defense, feedback on your reasoning, and notes for your reflection.
 
 [Editable PowerPoint](M8S2_Team_Presentations_and_Individual_Defenses_Two.pptx) · [PDF](M8S2_Team_Presentations_and_Individual_Defenses_Two.pdf)
 
-## 0–5 Minutes · The Presentation and Defense Are Distinct
+## 0–5 Minutes: Review the Assessment Format
 
-| Component | Who responds | Time |
+| Component | Format | Deadline or Slot |
 | --- | --- | --- |
-| Client presentation | Team | 10 minutes |
-| Oral defense | Individual | 5 minutes per student |
+| Team presentation | Ten-minute recording | Sunday of Module 7 |
+| Individual defense | Five minutes live | Module 8 Canvas slot |
 
-Follow the posted slots; every student has a defense.
+The recorded presentation is assessed within the existing 20-point team Report and Deck rubric, under Recommendation and Deck (3 of 20 points). Its separate upload adds no points or weight. The individual oral defense remains 20 points. The team project totals 30%: proposal 10% and report, deck, and recorded presentation 20%.
 
-Team report and deck are shared work. The oral defense is separately individual, with no live AI assistance or teammate prompting. Keep transitions brief. Timings are the existing format, not new grade weights.
+The team recording is already submitted. Use the meeting for individual questions. Each student answers without live AI assistance or teammate prompting. Students may consult their submitted report, deck, notebook, saved outputs, frozen plan, and brief notes.
 
-## 5–45 Minutes · Scheduled Presentation and Defense Block
+## 5–45 Minutes: Scheduled Individual Defenses
 
-State the decision and the comparison.
+Explain the design and locate its records.
 
-Show the strongest evidence and a credible rival.
+Reconstruct a calculation and its uncertainty.
 
-Explain the recommendation and its review condition.
+Defend the recommendation and identify a credible rival.
 
-Use this slide between presentations. Replace it with each team’s own deck during the presentation. The 40-minute block follows the posted timetable, which can combine team presentations and individual defenses. Do not use generic slides as a substitute for the student presentation.
+Use the posted five-minute slots. Ask comparable core questions across the three rubric areas and a brief follow-up when useful. Score Design and Records out of 8, Calculations and Uncertainty out of 8, and Interpretation and Action out of 4. Keep transitions brief and have students open their materials before their slots.
 
-## 45–85 Minutes · Continue the Posted Slots
+## 45–85 Minutes: Continue the Posted Slots
 
 Keep each response within its assigned time.
 
-Individual speakers explain their own reasoning.
+Explain the reasoning in your own words.
 
-Observers record a question and a useful comparison.
+Support your answer with the submitted evidence.
 
-Continue the scheduled presentation or defense slots. The instructor selects questions about assumptions, uncertainty, rival mechanisms, managerial action, agency, welfare, and documented revisions. Observers give feedback when the timetable permits. Do not reveal assessment answers in advance.
+Continue individual defenses. The instructor may ask about assumptions, uncertainty, rival mechanisms, managerial action, agency, welfare, or documented revisions. Explain the full audit, including work completed by teammates.
 
-## 85–90 Minutes · Record Feedback and Complete the Week
+## 85–90 Minutes: Record Feedback and Complete the Week
 
-Save the feedback that changes a claim or action.
+Save feedback that changes a claim or action.
 
-Complete the team report, deck, and required logs.
+Submit your reflection by Sunday of Module 8.
 
-Submit your own reflection using the posted deadline.
+Submit your confidential teammate evaluation by the same deadline.
 
-The two regular meetings provide 160 minutes of presentation and defense time, after opening and closing activities. For 22 students, defenses take 110 minutes. Seven team talks add 70 minutes; eight add 80. Reserve a 30-minute overflow block and post each student’s slot. With seven teams, 20 minutes of overflow is required; with eight, all 30 minutes is required. This reserve must be scheduled; the deck does not claim it has been booked. Exact due dates and slot assignments are in Canvas.
+The reflection contributes 10% and the confidential teammate evaluation 4%. Prepare reflection notes during the course and incorporate defense feedback before submission. The common Sunday deadline replaces the earlier 48-hour window. The team package and recording were due Sunday of Module 7, replacing the earlier 24-hour deck rule. Preserve any later corrections as dated revisions; the submitted version remains identifiable.
 
+## Scheduling Guidance
 
-## Assessment Reminder
+Module 8 meetings are for individual oral defenses. The two regular meetings allocate 160 minutes to five-minute defenses, enough for 32 students. At 50 students, defenses require 250 minutes, so the teaching team must schedule at least 90 additional assessment minutes in office hours, plus time for transitions. Canvas lists every individual slot, including any additional office hours.
 
-The team report/deck and individual oral defense each contribute 20%; the individual reflection contributes 10%. Submit the separate confidential teammate evaluation (4%) through the instructor-only Canvas assignment. See [Peer Engagement](../02_Assessments/M1_8_Peer_Engagement.md).
-
-## Assessment Workshop Guidance
-
-Use the team package submitted at least 24 hours before the assigned presentation. Members defend immediately after the team talk in the posted order unless a named slot is assigned to overflow. Students may consult their own submitted materials and brief notes. Preserve any later correction as a dated revision; the submitted version remains identifiable. The individual reflection follows the defense with a 48-hour writing window and the exact Canvas deadline.
-
-See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md) and current briefs for the complete instructions.
+See the [assessment roadmap](../02_Assessments/M1_8_Assessment_Roadmap.md), [Part 2 brief](../02_Assessments/M4A1_Project_Part_2.md), and [peer engagement instructions](../02_Assessments/M1_8_Peer_Engagement.md). Exact deadlines and defense appointments appear in Canvas.
